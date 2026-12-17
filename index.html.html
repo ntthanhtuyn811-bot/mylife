@@ -1,0 +1,2401 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bí kíp kỷ luật · Học bổng &amp; ĐRL UEL</title>
+  <!-- Hỗ trợ lưu lên màn hình chính điện thoại -->
+  <meta name="theme-color" content="#0B1020" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Bí kíp kỷ luật" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='50%25' cy='30%25' r='80%25'%3E%3Cstop offset='0%25' stop-color='%231E2952'/%3E%3Cstop offset='100%25' stop-color='%23080C18'/%3E%3C/radialGradient%3E%3ClinearGradient id='ring' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FACC15'/%3E%3Cstop offset='55%25' stop-color='%238B5CF6'/%3E%3Cstop offset='100%25' stop-color='%2338BDF8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23bg)'/%3E%3Crect x='10' y='10' width='160' height='160' rx='34' fill='none' stroke='url(%23ring)' stroke-width='5'/%3E%3Cpath d='M104 42a46 46 0 1 0 34 74 36 36 0 1 1-34-74z' fill='%23FACC15'/%3E%3Cpath d='M126 48l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%2338BDF8'/%3E%3Cpath d='M52 54l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23C4B5FD'/%3E%3Ccircle cx='138' cy='88' r='3' fill='%23FDE047'/%3E%3Ccircle cx='66' cy='40' r='2.5' fill='%237DD3FC'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='50%25' cy='30%25' r='80%25'%3E%3Cstop offset='0%25' stop-color='%231E2952'/%3E%3Cstop offset='100%25' stop-color='%23080C18'/%3E%3C/radialGradient%3E%3ClinearGradient id='ring' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23FACC15'/%3E%3Cstop offset='55%25' stop-color='%238B5CF6'/%3E%3Cstop offset='100%25' stop-color='%2338BDF8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='url(%23bg)'/%3E%3Crect x='10' y='10' width='160' height='160' rx='34' fill='none' stroke='url(%23ring)' stroke-width='5'/%3E%3Cpath d='M104 42a46 46 0 1 0 34 74 36 36 0 1 1-34-74z' fill='%23FACC15'/%3E%3Cpath d='M126 48l3 9 9 3-9 3-3 9-3-9-9-3 9-3z' fill='%2338BDF8'/%3E%3Cpath d='M52 54l2 5 5 2-5 2-2 5-2-5-5-2 5-2z' fill='%23C4B5FD'/%3E%3Ccircle cx='138' cy='88' r='3' fill='%23FDE047'/%3E%3Ccircle cx='66' cy='40' r='2.5' fill='%237DD3FC'/%3E%3C/svg%3E" />
+  <link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22B%C3%AD%20k%C3%ADp%20k%E1%BB%B7%20lu%E1%BA%ADt%20%C2%B7%20UEL%22%2C%22short_name%22%3A%22K%E1%BB%B7%20lu%E1%BA%ADt%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%230B1020%22%2C%22theme_color%22%3A%22%230B1020%22%7D" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-dark: #0B1020;
+      --surface: #141B34;
+      --surface-2: #1C2545;
+      --line: #2C3863;
+      --text-main: #F1F5F9;
+      --text-dim: #94A3B8;
+      --gold: #FACC15;
+      --violet: #8B5CF6;
+      --sky: #38BDF8;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(rgba(139, 92, 246, 0.16) 1px, transparent 1px),
+        radial-gradient(rgba(56, 189, 248, 0.11) 1px, transparent 1px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+      color: var(--text-main);
+    }
+
+    .font-cute {
+      font-family: 'Quicksand', 'Be Vietnam Pro', system-ui, sans-serif;
+    }
+
+    .pop-card {
+      background: var(--surface);
+      border: 2px solid var(--line);
+      box-shadow: 0 6px 20px rgba(4, 7, 17, 0.45);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .pop-card-gold {
+      background: linear-gradient(135deg, rgba(250, 204, 21, 0.12), #141B34 65%);
+      border: 2px solid rgba(250, 204, 21, 0.45);
+      box-shadow: 0 6px 20px rgba(4, 7, 17, 0.45);
+    }
+
+    .pop-card-violet {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.16), #141B34 65%);
+      border: 2px solid rgba(167, 139, 250, 0.45);
+      box-shadow: 0 6px 20px rgba(4, 7, 17, 0.45);
+    }
+
+    .pop-card-sky {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.14), #141B34 65%);
+      border: 2px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 6px 20px rgba(4, 7, 17, 0.45);
+    }
+
+    .pop-btn {
+      border: 1.5px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 3px 0 rgba(5, 8, 20, 0.7);
+      transition: transform 0.12s ease, filter 0.12s ease, border-color 0.12s ease;
+    }
+    .pop-btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
+    .pop-btn:active {
+      transform: translateY(1px);
+    }
+
+    .tab-active {
+      background: linear-gradient(135deg, #8B5CF6, #38BDF8);
+      color: #0B1020;
+      border: 2px solid #E2E8F0;
+      font-weight: 800;
+      box-shadow: 0 4px 14px rgba(139, 92, 246, 0.35);
+    }
+
+    .tab-inactive {
+      background-color: var(--surface);
+      color: #CBD5E1;
+      border: 2px solid var(--line);
+    }
+    .tab-inactive:hover {
+      border-color: #FACC15;
+      color: #FACC15;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Cute dark scrollbars */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0B1020; }
+    ::-webkit-scrollbar-thumb { background: #334155; border-radius: 99px; }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    .float-slow { animation: floatSlow 3.2s ease-in-out infinite; }
+  </style>
+</head>
+<body class="min-h-screen pb-16">
+
+  <!-- Toast container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[120] flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <!-- PIN lock screen -->
+  <div id="lock-screen" class="fixed inset-0 z-[100] bg-[#0B1020] flex items-center justify-center p-4" style="background-image: radial-gradient(rgba(139, 92, 246, 0.22) 1px, transparent 1px); background-size: 24px 24px;">
+    <div class="pop-card rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center relative overflow-hidden border-violet-500/50">
+      <div class="absolute -top-8 -right-8 w-24 h-24 rounded-full bg-violet-500/20 border border-violet-400/40 pointer-events-none"></div>
+      <div class="absolute -bottom-10 -left-10 w-24 h-24 rounded-full bg-amber-400/15 border border-amber-400/40 pointer-events-none"></div>
+
+      <div class="relative z-10">
+        <div class="w-16 h-16 mx-auto mb-3 rounded-2xl bg-gradient-to-br from-amber-300 via-violet-500 to-sky-400 flex items-center justify-center text-3xl shadow-lg shadow-violet-500/30 float-slow">
+          🔐
+        </div>
+        <h1 class="font-cute text-2xl font-bold text-slate-100">Góc riêng của tui</h1>
+        <p class="text-xs text-slate-400 mt-1">Chỉ mình tui vô được thôi nha • nhập mã PIN 4 số</p>
+
+        <div id="pin-dots" class="flex justify-center gap-3 my-6">
+          <span class="w-4 h-4 rounded-full border-2 border-slate-500 bg-transparent transition-all"></span>
+          <span class="w-4 h-4 rounded-full border-2 border-slate-500 bg-transparent transition-all"></span>
+          <span class="w-4 h-4 rounded-full border-2 border-slate-500 bg-transparent transition-all"></span>
+          <span class="w-4 h-4 rounded-full border-2 border-slate-500 bg-transparent transition-all"></span>
+        </div>
+
+        <p id="pin-error" class="text-xs font-semibold text-amber-300 h-4 mb-2"></p>
+
+        <div class="grid grid-cols-3 gap-2.5 max-w-[240px] mx-auto mb-5">
+          <button type="button" data-pin="1" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">1</button>
+          <button type="button" data-pin="2" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">2</button>
+          <button type="button" data-pin="3" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">3</button>
+          <button type="button" data-pin="4" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">4</button>
+          <button type="button" data-pin="5" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">5</button>
+          <button type="button" data-pin="6" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">6</button>
+          <button type="button" data-pin="7" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">7</button>
+          <button type="button" data-pin="8" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">8</button>
+          <button type="button" data-pin="9" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">9</button>
+          <button type="button" id="pin-clear" class="pop-btn bg-amber-400/20 hover:bg-amber-400/30 text-amber-300 rounded-2xl py-3 text-xs font-bold">Xóa</button>
+          <button type="button" data-pin="0" class="pin-key pop-btn bg-[#1C2545] hover:bg-violet-500/30 text-slate-100 rounded-2xl py-3 font-cute text-xl font-bold">0</button>
+          <button type="button" id="pin-back" class="pop-btn bg-sky-400/20 hover:bg-sky-400/30 text-sky-300 rounded-2xl py-3 flex items-center justify-center"><i data-lucide="delete" class="w-5 h-5"></i></button>
+        </div>
+
+        <p id="pin-hint" class="text-[11px] text-slate-400 px-2">Mặc định: <span class="font-bold text-amber-300 bg-amber-400/15 px-1.5 py-0.5 rounded border border-amber-400/30">1812</span> (ngày bắt đầu 18/12) — đổi trong cài đặt</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main app -->
+  <div id="app" class="max-w-6xl mx-auto px-3 sm:px-5 pt-4 sm:pt-6">
+
+    <!-- Header -->
+    <header class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-300 via-violet-500 to-sky-400 flex items-center justify-center text-2xl shrink-0 shadow-lg shadow-violet-500/25">
+          ⚡
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 class="font-cute text-xl sm:text-2xl font-bold text-slate-100 leading-tight">Bí kíp kỷ luật</h1>
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-400/50 text-amber-300">Bắt đầu 18/12</span>
+          </div>
+          <p class="text-xs text-slate-400">UEL · VUS · Gym 5 buổi · tiếng Anh · mục tiêu học bổng &amp; ĐRL</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <div class="hidden sm:flex items-center gap-1.5 bg-violet-500/15 border border-violet-400/40 rounded-xl px-3 py-1.5 text-xs font-bold text-violet-200">
+          <span>🔥 Streak:</span>
+          <span id="header-streak" class="text-amber-300">0 ngày</span>
+        </div>
+        <button type="button" id="btn-home-guide" title="Cách lưu ra màn hình chính điện thoại" class="pop-btn bg-[#1C2545] hover:bg-sky-500/20 rounded-xl p-2 text-sky-300">
+          <i data-lucide="smartphone" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="btn-lock" title="Khóa màn hình" class="pop-btn bg-[#1C2545] hover:bg-amber-400/20 rounded-xl p-2 text-amber-300">
+          <i data-lucide="lock" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="btn-settings" title="Cài đặt và sao lưu" class="pop-btn bg-[#1C2545] hover:bg-violet-500/20 rounded-xl p-2 text-violet-300">
+          <i data-lucide="settings" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Single-line navigation -->
+    <nav class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-5">
+      <button type="button" data-tab="today" class="nav-tab tab-active shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5">
+        <i data-lucide="sparkles" class="w-4 h-4"></i> Hôm nay
+      </button>
+      <button type="button" data-tab="schedule" class="nav-tab tab-inactive shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5">
+        <i data-lucide="calendar-days" class="w-4 h-4"></i> Lịch tuần
+      </button>
+      <button type="button" data-tab="rewards" class="nav-tab tab-inactive shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5">
+        <i data-lucide="gift" class="w-4 h-4"></i> Thưởng &amp; phạt
+      </button>
+      <button type="button" data-tab="drl" class="nav-tab tab-inactive shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5">
+        <i data-lucide="award" class="w-4 h-4"></i> Điểm rèn luyện
+      </button>
+      <button type="button" data-tab="grades" class="nav-tab tab-inactive shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5">
+        <i data-lucide="graduation-cap" class="w-4 h-4"></i> Bảng điểm
+      </button>
+    </nav>
+
+    <!-- ===================================== -->
+    <!-- TAB 1: HÔM NAY                        -->
+    <!-- ===================================== -->
+    <section id="tab-today" class="tab-panel space-y-5">
+
+      <!-- Recovery banner -->
+      <div id="recovery-banner" class="hidden pop-card rounded-2xl bg-amber-400/10 border-amber-400/60 p-3.5 flex items-center gap-3">
+        <span class="text-2xl shrink-0">🚨</span>
+        <div class="text-xs sm:text-sm">
+          <p class="font-bold text-amber-300">Quy tắc “không phá lệ 2 ngày liên tiếp”</p>
+          <p class="text-slate-300">Hôm qua lỡ ngủ trễ hoặc quên đọc bài rồi — hôm nay bắt buộc quay lại đúng giờ ngủ <span class="font-bold text-amber-200">23h15</span> nhe.</p>
+        </div>
+      </div>
+
+      <!-- Day switcher -->
+      <div class="pop-card rounded-3xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <p class="text-[11px] font-bold tracking-wide text-sky-300" id="today-date-label">Tuần 1 · 18/12/2026</p>
+            <h2 class="font-cute text-xl font-bold text-slate-100" id="today-title">Thứ 6 — bắt đầu hành trình</h2>
+          </div>
+          <div class="flex items-center gap-1.5 flex-wrap">
+            <span id="live-clock" class="text-[11px] font-bold px-2.5 py-1.5 rounded-xl bg-[#0B1020] border border-sky-400/40 text-sky-300 tabular-nums">--:--:--</span>
+            <button type="button" id="btn-prev-day" class="pop-btn bg-[#1C2545] rounded-xl p-1.5 text-slate-200 hover:border-amber-400" title="Ngày trước"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+            <button type="button" id="btn-jump-today" class="pop-btn bg-sky-400/20 border-sky-400/40 text-sky-200 rounded-xl px-2.5 py-1.5 text-[11px] font-bold">Hôm nay</button>
+            <button type="button" id="btn-jump-start" class="pop-btn bg-amber-400/20 border-amber-400/40 text-amber-300 rounded-xl px-2.5 py-1.5 text-[11px] font-bold">18/12</button>
+            <button type="button" id="btn-next-day" class="pop-btn bg-[#1C2545] rounded-xl p-1.5 text-slate-200 hover:border-amber-400" title="Ngày sau"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+          </div>
+        </div>
+        <div id="week-pills" class="grid grid-cols-7 gap-1.5 sm:gap-2"></div>
+      </div>
+
+      <!-- KPI cards -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        <!-- Game gate -->
+        <div id="game-gate-card" class="pop-card-violet rounded-2xl p-3.5 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-[11px] font-bold text-violet-300">Sandy Bus / Skewer Jam</span>
+            <span id="game-gate-icon" class="text-lg">🔒</span>
+          </div>
+          <p id="game-gate-status" class="font-cute text-base font-bold text-slate-100 leading-tight">Đang khóa</p>
+          <p id="game-gate-desc" class="text-[11px] text-slate-400 mt-1">Xong đọc trước &amp; ôn bài là mở.</p>
+        </div>
+
+        <!-- 22h45 countdown -->
+        <div class="pop-card-gold rounded-2xl p-3.5 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-[11px] font-bold text-amber-300">Đếm ngược chốt máy 22h45</span>
+            <span class="text-lg">📵</span>
+          </div>
+          <p id="cutoff-countdown" class="font-cute text-lg font-bold text-amber-200 tabular-nums leading-tight">--:--:--</p>
+          <button type="button" id="btn-phone-away" class="mt-1.5 text-[11px] font-bold px-2 py-1 rounded-lg border border-amber-400/40 bg-[#0B1020]/60 text-amber-100 hover:bg-amber-400/20 transition text-left truncate">
+            ☐ Đã sạc xa giường
+          </button>
+        </div>
+
+        <!-- Weekly points -->
+        <div class="pop-card-sky rounded-2xl p-3.5 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-[11px] font-bold text-sky-300">Điểm tuần này</span>
+            <span class="text-lg">🍜</span>
+          </div>
+          <p class="font-cute text-xl font-bold text-slate-100"><span id="week-points-val">0</span><span class="text-sm text-slate-400">/7</span></p>
+          <div class="w-full h-2 bg-[#0B1020] border border-sky-400/40 rounded-full overflow-hidden mt-1">
+            <div id="week-points-bar" class="h-full bg-gradient-to-r from-sky-400 to-amber-300 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <!-- Weekly DRL activity goal -->
+        <div id="today-drl-card" class="pop-card rounded-2xl p-3.5 flex flex-col justify-between">
+          <div class="flex items-center justify-between mb-1">
+            <span class="text-[11px] font-bold text-violet-300">ĐRL tuần (≥1 lần)</span>
+            <span id="today-drl-icon" class="text-lg">🎯</span>
+          </div>
+          <p id="today-drl-status" class="font-cute text-base font-bold text-slate-100 leading-tight">0 hoạt động</p>
+          <button type="button" id="btn-goto-drl" class="mt-1.5 text-[11px] font-bold px-2 py-1 rounded-lg border border-violet-400/40 bg-violet-500/15 text-violet-200 hover:bg-violet-500/30 transition text-left truncate">
+            + Ghi hoạt động tuần
+          </button>
+        </div>
+      </div>
+
+      <!-- Daily checklist & Sleep/Penalties -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 pop-card rounded-3xl p-4 sm:p-5">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div class="flex items-center gap-2">
+              <span class="text-xl">✅</span>
+              <h3 class="font-cute text-lg font-bold text-slate-100">Nhiệm vụ trong ngày</h3>
+            </div>
+            <span id="daily-progress-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-sky-400/15 border border-sky-400/40 text-sky-200">0/0 xong</span>
+          </div>
+
+          <div class="w-full h-3 bg-[#0B1020] border border-slate-700 rounded-full overflow-hidden mb-4">
+            <div id="daily-progress-bar" class="h-full bg-gradient-to-r from-violet-500 via-sky-400 to-amber-300 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <div id="daily-tasks-list" class="space-y-2.5"></div>
+        </div>
+
+        <div class="space-y-4">
+          <!-- Sleep check-in -->
+          <div class="pop-card-violet rounded-3xl p-4 sm:p-5">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="text-xl">🌙</span>
+              <h3 class="font-cute text-lg font-bold text-slate-100">Chấm điểm giấc ngủ</h3>
+            </div>
+            <p class="text-[11px] text-slate-300 mb-3" id="sleep-target-note">Mục tiêu hôm nay: ngủ trước 23h15 · dậy 6h10</p>
+
+            <div class="space-y-2">
+              <label class="flex items-center justify-between p-2.5 rounded-2xl bg-[#0B1020]/70 border border-violet-400/40 cursor-pointer hover:border-amber-300 transition">
+                <div class="flex items-center gap-2">
+                  <input type="checkbox" id="chk-sleep-ok" class="w-4 h-4 accent-amber-400" />
+                  <span class="text-xs font-bold text-slate-100">Ngủ đúng giờ</span>
+                </div>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300">+0.5đ</span>
+              </label>
+
+              <label class="flex items-center justify-between p-2.5 rounded-2xl bg-[#0B1020]/70 border border-violet-400/40 cursor-pointer hover:border-amber-300 transition">
+                <div class="flex items-center gap-2">
+                  <input type="checkbox" id="chk-wake-ok" class="w-4 h-4 accent-amber-400" />
+                  <span class="text-xs font-bold text-slate-100">Dậy đúng giờ</span>
+                </div>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300">+0.5đ</span>
+              </label>
+            </div>
+
+            <div id="today-point-result" class="mt-3 text-center text-xs font-bold py-2 px-3 rounded-xl bg-[#0B1020]/60 border border-slate-700 text-slate-300">
+              Hoàn thành cả 2 để nhận 1 điểm tuần
+            </div>
+          </div>
+
+          <!-- Penalty toggles -->
+          <div class="pop-card rounded-3xl p-4 sm:p-5">
+            <div class="flex items-center justify-between mb-3">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">⚡</span>
+                <h3 class="font-cute text-base font-bold text-slate-100">Ghi nhận vi phạm</h3>
+              </div>
+              <button type="button" id="btn-quick-fine" class="text-[11px] font-bold text-sky-300 hover:underline">Heo đất →</button>
+            </div>
+
+            <div class="space-y-2 text-xs">
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#0B1020]/50 border border-slate-700 hover:border-amber-400/50 cursor-pointer">
+                <input type="checkbox" id="chk-skip-preview" class="mt-0.5 w-4 h-4 accent-amber-400" />
+                <span>
+                  <span class="font-bold text-slate-100 block">Không đọc trước bài</span>
+                  <span class="text-[11px] text-slate-400">Phạt sáng mai dậy lúc 5h40 (-30p ngủ)</span>
+                </span>
+              </label>
+
+              <label class="flex items-start gap-2.5 p-2.5 rounded-xl bg-[#0B1020]/50 border border-slate-700 hover:border-violet-400/50 cursor-pointer">
+                <input type="checkbox" id="chk-late-sleep" class="mt-0.5 w-4 h-4 accent-violet-400" />
+                <span>
+                  <span class="font-bold text-slate-100 block">Ngủ quá giờ (sau 23h30)</span>
+                  <span class="text-[11px] text-slate-400">Phạt ngày mai cấm chơi game 1 ngày</span>
+                </span>
+              </label>
+
+              <div class="pt-1">
+                <label class="text-[11px] font-bold text-slate-400 block mb-1">Ghi chú / việc vặt phạt:</label>
+                <div class="flex gap-1.5">
+                  <input type="text" id="input-daily-note" placeholder="Ví dụ: rửa chén, lau bàn học..." class="flex-1 text-xs bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-2.5 py-1.5 outline-none" />
+                  <button type="button" id="btn-random-chore" title="Gợi ý việc vặt" class="pop-btn bg-amber-400/20 text-amber-300 rounded-xl px-2.5 py-1.5 text-xs font-bold">🎲</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- TAB 2: LỊCH TUẦN                      -->
+    <!-- ===================================== -->
+    <section id="tab-schedule" class="tab-panel hidden space-y-4">
+      <div class="pop-card rounded-3xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="font-cute text-xl font-bold text-slate-100">Thời khóa biểu cả tuần</h2>
+            <p class="text-xs text-slate-400">Bấm vào bất kỳ thứ nào để mở check-in ngày đó nha.</p>
+          </div>
+          <span class="text-xs font-bold px-3 py-1 rounded-full bg-sky-400/15 border border-sky-400/40 text-sky-200">Gym 5 buổi/tuần 💪</span>
+        </div>
+        <div id="schedule-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- TAB 3: THƯỞNG & PHẠT                  -->
+    <!-- ===================================== -->
+    <section id="tab-rewards" class="tab-panel hidden space-y-5">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <!-- Weekly reward -->
+        <div class="pop-card-gold rounded-3xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-400/20 border border-amber-400/40 text-amber-200">Thưởng cuối tuần</span>
+            <span class="text-2xl">🍜</span>
+          </div>
+          <h3 class="font-cute text-xl font-bold text-slate-100 mb-1">Đủ 5/7 điểm ngủ &amp; dậy đúng giờ</h3>
+          <p class="text-xs text-slate-300 mb-3">Tự thưởng một món nóng hổi, chua cay đúng gu: tô mì cay tomyum, udon xào kim chi hoặc ly trà trái cây / matcha mát lạnh.</p>
+
+          <div class="flex items-center justify-between text-xs font-bold mb-1">
+            <span class="text-slate-300">Tiến độ tuần hiện tại</span>
+            <span id="reward-week-text" class="text-amber-300">0 / 5 điểm</span>
+          </div>
+          <div class="w-full h-3 bg-[#0B1020] border border-amber-400/40 rounded-full overflow-hidden mb-3">
+            <div id="reward-week-bar" class="h-full bg-gradient-to-r from-amber-300 to-yellow-500 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <button type="button" id="btn-claim-weekly" class="pop-btn w-full rounded-2xl py-2.5 text-sm font-bold bg-[#1C2545] text-slate-400 cursor-not-allowed">
+            Cần thêm điểm để mở khóa
+          </button>
+        </div>
+
+        <!-- Monthly milestone -->
+        <div class="pop-card-violet rounded-3xl p-5">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-violet-500/20 border border-violet-400/40 text-violet-200">Cột mốc 1 tháng (4 tuần)</span>
+            <span class="text-2xl">🎁</span>
+          </div>
+          <h3 class="font-cute text-xl font-bold text-slate-100 mb-1">Duy trì ổn định ≥ 80%</h3>
+          <p class="text-xs text-slate-300 mb-3">Tự thưởng món nhỏ đang thích: đồ làm hạt nhựa ủi, phụ kiện trang điểm, hoặc 1 buổi đi chơi / workshop thư giãn.</p>
+
+          <div class="flex items-center justify-between text-xs font-bold mb-1">
+            <span class="text-slate-300">Tiến độ 28 ngày (từ 18/12)</span>
+            <span id="reward-month-text" class="text-violet-300">0% (0/28 ngày)</span>
+          </div>
+          <div class="w-full h-3 bg-[#0B1020] border border-violet-400/40 rounded-full overflow-hidden mb-3">
+            <div id="reward-month-bar" class="h-full bg-gradient-to-r from-violet-500 to-sky-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <div class="text-xs text-violet-200 bg-[#0B1020]/60 border border-violet-400/30 rounded-xl px-3 py-2">
+            Mục tiêu: ít nhất <span class="font-bold text-amber-300">23 / 28 ngày</span> đạt chuẩn.
+          </div>
+        </div>
+      </div>
+
+      <!-- Piggy bank -->
+      <div class="pop-card-sky rounded-3xl p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-2xl bg-sky-400/20 border border-sky-400/40 flex items-center justify-center text-2xl">🐷</div>
+            <div>
+              <h3 class="font-cute text-lg font-bold text-slate-100">Heo đất phạt tài chính</h3>
+              <p class="text-xs text-slate-400">Thức quá 0h không lý do chính đáng → đút 20.000đ – 50.000đ</p>
+            </div>
+          </div>
+          <div class="text-right">
+            <p class="text-[11px] font-bold text-slate-400">Tổng quỹ đang khóa</p>
+            <p id="piggy-total-val" class="font-cute text-2xl font-bold text-sky-300">0đ</p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-4">
+          <input type="text" id="fine-reason" placeholder="Lý do (ví dụ: lố ván Skewer Jam...)" class="sm:col-span-2 text-xs bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-3 py-2 outline-none" />
+          <div class="flex gap-2">
+            <button type="button" data-fine="20000" class="btn-add-fine pop-btn flex-1 bg-sky-400/20 text-sky-200 border-sky-400/40 rounded-xl py-2 text-xs font-bold">+20k</button>
+            <button type="button" data-fine="50000" class="btn-add-fine pop-btn flex-1 bg-amber-400/20 text-amber-200 border-amber-400/40 rounded-xl py-2 text-xs font-bold">+50k</button>
+          </div>
+        </div>
+
+        <div id="fine-history-list" class="space-y-1.5 max-h-52 overflow-y-auto pr-1"></div>
+      </div>
+
+      <!-- Rules recap -->
+      <div class="pop-card rounded-3xl p-5">
+        <h3 class="font-cute text-lg font-bold text-slate-100 mb-3">📌 Bộ quy tắc cắt đứt cám dỗ</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="bg-[#0B1020]/60 border border-amber-400/30 rounded-2xl p-3">
+            <p class="font-bold text-amber-300 mb-1">1. Luật “điện thoại ngoài tầm tay”</p>
+            <p class="text-slate-300">Đúng 22h45 báo thức reo → thoát game ngay → cắm sạc ở bàn học xa giường.</p>
+          </div>
+          <div class="bg-[#0B1020]/60 border border-sky-400/30 rounded-2xl p-3">
+            <p class="font-bold text-sky-300 mb-1">2. Luật “không phá lệ 2 ngày liên tiếp”</p>
+            <p class="text-slate-300">Lỡ hôm nay thức khuya thì không bỏ cuộc — ngày mai bắt buộc quay lại đúng 23h15 ngủ.</p>
+          </div>
+          <div class="bg-[#0B1020]/60 border border-violet-400/30 rounded-2xl p-3">
+            <p class="font-bold text-violet-300 mb-1">3. Mất 30 phút ngủ sáng</p>
+            <p class="text-slate-300">Tối đó quên đọc trước bài thì sáng hôm sau tự động dậy 5h40 thay vì 6h10.</p>
+          </div>
+          <div class="bg-[#0B1020]/60 border border-slate-600 rounded-2xl p-3">
+            <p class="font-bold text-slate-200 mb-1">4. Cấm game hôm sau</p>
+            <p class="text-slate-300">Ngủ quá 23h30 vì mải chơi game → ngày mai gỡ tạm app ra màn hình phụ, cấm mở 1 ngày.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Weekly completion chart -->
+      <div class="pop-card rounded-3xl p-5">
+        <h3 class="font-cute text-lg font-bold text-slate-100 mb-1">📊 Biểu đồ hoàn thành tuần đang xem</h3>
+        <p class="text-xs text-slate-400 mb-3">Tỷ lệ % nhiệm vụ hoàn thành mỗi ngày (Thứ 2 → Chủ Nhật)</p>
+        <div class="relative h-60 w-full">
+          <canvas id="weeklyChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- TAB 4: ĐIỂM RÈN LUYỆN UEL             -->
+    <!-- ===================================== -->
+    <section id="tab-drl" class="tab-panel hidden space-y-5">
+
+      <!-- Total summary + Weekly goal -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 pop-card-violet rounded-3xl p-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="font-cute text-xl font-bold text-slate-100">Bảng điểm rèn luyện UEL</h2>
+              <p class="text-xs text-slate-300">Tự giới hạn điểm trần từng mục (25 / 20 / 20 / 15 / 20)</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <select id="drl-semester-select" class="text-xs font-bold bg-[#0B1020] text-amber-300 border border-amber-400/50 rounded-xl px-2.5 py-1.5 outline-none"></select>
+              <span id="drl-rank-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-400/20 border border-amber-400/40 text-amber-200">Khá</span>
+            </div>
+          </div>
+
+          <div class="flex items-end justify-between gap-4 mb-2">
+            <div>
+              <span id="drl-total-score" class="font-cute text-4xl font-bold text-amber-300">0</span>
+              <span class="text-sm text-slate-400 font-bold"> / 100 điểm</span>
+            </div>
+            <p class="text-xs text-slate-300" id="drl-total-note">Tích các tiêu chí bên dưới để tính điểm tự động</p>
+          </div>
+          <div class="w-full h-3.5 bg-[#0B1020] border border-violet-400/40 rounded-full overflow-hidden mb-4">
+            <div id="drl-total-bar" class="h-full bg-gradient-to-r from-violet-500 via-sky-400 to-amber-300 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <div id="drl-section-pills" class="grid grid-cols-2 sm:grid-cols-5 gap-2"></div>
+        </div>
+
+        <!-- Weekly ≥ 1 DRL activity -->
+        <div class="pop-card-gold rounded-3xl p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-400/40">Mục tiêu hàng tuần</span>
+              <span id="drl-week-badge-icon" class="text-xl">🎯</span>
+            </div>
+            <h3 class="font-cute text-lg font-bold text-slate-100">Ít nhất 1 hoạt động / tuần</h3>
+            <p id="drl-week-summary" class="text-xs text-slate-300 mt-1 mb-3">Tuần này chưa ghi hoạt động nào.</p>
+
+            <div class="flex flex-col gap-2 mb-3">
+              <input type="text" id="input-drl-activity" placeholder="Tên hoạt động (ví dụ: hội thảo, khảo sát...)" class="text-xs bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-amber-400 rounded-xl px-3 py-2 outline-none" />
+              <div class="flex gap-2">
+                <input type="text" id="input-drl-activity-code" placeholder="Mã (vd: CT2503N)" class="w-32 text-xs bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-amber-400 rounded-xl px-2.5 py-2 outline-none" />
+                <button type="button" id="btn-add-drl-activity" class="pop-btn flex-1 bg-amber-400 text-[#0B1020] rounded-xl py-2 text-xs font-extrabold">+ Ghi tuần này</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="drl-activity-log" class="space-y-1.5 max-h-36 overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+
+      <!-- Filter bar -->
+      <div class="flex flex-wrap items-center gap-2">
+        <input type="text" id="drl-search" placeholder="Tìm nhanh mã CT... hoặc tên tiêu chí..." class="flex-1 min-w-[200px] text-xs bg-[#141B34] text-slate-100 border-2 border-[#2C3863] focus:border-violet-400 rounded-2xl px-3.5 py-2.5 outline-none" />
+        <div class="flex gap-1.5 overflow-x-auto no-scrollbar" id="drl-filter-btns"></div>
+      </div>
+
+      <!-- Criteria accordion / sections -->
+      <div id="drl-criteria-container" class="space-y-4"></div>
+    </section>
+
+    <!-- ===================================== -->
+    <!-- TAB 5: BẢNG ĐIỂM HỌC TẬP              -->
+    <!-- ===================================== -->
+    <section id="tab-grades" class="tab-panel hidden space-y-5">
+
+      <!-- Semester selector + KPI -->
+      <div class="pop-card-sky rounded-3xl p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 class="font-cute text-xl font-bold text-slate-100">Bảng điểm theo học kỳ</h2>
+            <select id="grade-semester-select" class="text-xs font-bold bg-[#0B1020] text-sky-300 border border-sky-400/50 rounded-xl px-3 py-1.5 outline-none"></select>
+            <button type="button" id="btn-add-semester" class="pop-btn bg-violet-500/20 text-violet-200 border-violet-400/40 rounded-xl px-2.5 py-1.5 text-xs font-bold">+ Thêm kỳ</button>
+            <button type="button" id="btn-del-semester" title="Xóa học kỳ đang chọn" class="pop-btn bg-[#1C2545] text-slate-400 hover:text-amber-300 rounded-xl p-1.5"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs">
+            <span class="text-slate-400">Mục tiêu học bổng:</span>
+            <input type="number" step="0.01" min="0" max="4" id="input-gpa-target" class="w-20 font-cute font-bold text-amber-300 bg-[#0B1020] border border-amber-400/40 rounded-xl px-2 py-1 text-center outline-none" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-[#0B1020]/70 border border-sky-400/30 rounded-2xl p-3">
+            <p class="text-[11px] text-slate-400 font-semibold">GPA học kỳ (hệ 4)</p>
+            <p id="grade-sem-gpa4" class="font-cute text-2xl font-bold text-sky-300">0.00</p>
+          </div>
+          <div class="bg-[#0B1020]/70 border border-violet-400/30 rounded-2xl p-3">
+            <p class="text-[11px] text-slate-400 font-semibold">Trung bình hệ 10</p>
+            <p id="grade-sem-avg10" class="font-cute text-2xl font-bold text-violet-300">0.00</p>
+          </div>
+          <div class="bg-[#0B1020]/70 border border-amber-400/30 rounded-2xl p-3">
+            <p class="text-[11px] text-slate-400 font-semibold">Tổng tín chỉ kỳ</p>
+            <p id="grade-sem-credits" class="font-cute text-2xl font-bold text-amber-300">0</p>
+          </div>
+          <div class="bg-[#0B1020]/70 border border-slate-700 rounded-2xl p-3">
+            <p class="text-[11px] text-slate-400 font-semibold">GPA tích lũy</p>
+            <p id="grade-cum-gpa4" class="font-cute text-2xl font-bold text-slate-100">0.00</p>
+            <p id="grade-gap-note" class="text-[10px] text-slate-400 mt-0.5 truncate"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add subject form -->
+      <div class="pop-card rounded-3xl p-4 sm:p-5">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h3 class="font-cute text-base font-bold text-slate-100">➕ Thêm môn học mới</h3>
+          <span class="text-[11px] text-amber-300 font-semibold">Cuối kỳ luôn chiếm 50%</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2 text-xs">
+          <input type="text" id="new-subj-name" placeholder="Tên môn học (ví dụ: Kinh tế vi mô)" class="sm:col-span-4 bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-3 py-2 outline-none" />
+          <input type="number" id="new-subj-credits" min="1" max="10" value="3" placeholder="Tín chỉ" class="sm:col-span-2 bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-3 py-2 outline-none" title="Số tín chỉ" />
+          <input type="number" id="new-subj-qt-pct" min="0" max="50" value="20" placeholder="% QT" class="sm:col-span-2 bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-violet-400 rounded-xl px-3 py-2 outline-none" title="% quá trình (GK tự = 50% - QT%)" />
+          <input type="number" step="0.05" min="0.05" max="2" id="new-subj-bonus-val" value="0.25" placeholder="+/lần" class="sm:col-span-2 bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-amber-400 rounded-xl px-3 py-2 outline-none" title="Điểm cộng mỗi lần tick" />
+          <button type="button" id="btn-add-subject" class="sm:col-span-2 pop-btn bg-gradient-to-r from-amber-300 to-sky-400 text-[#0B1020] rounded-xl py-2 font-extrabold">Thêm môn</button>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-2">Ghi chú: ô thứ 3 là % quá trình (ví dụ 20% thì giữa kỳ tự tính 30%, cuối kỳ cố định 50%); ô thứ 4 là số điểm cộng cho 1 lần tick (ví dụ 0.25 hoặc 0.5).</p>
+      </div>
+
+      <!-- Subjects list -->
+      <div id="subjects-list" class="space-y-3"></div>
+
+      <!-- Grades chart -->
+      <div class="pop-card rounded-3xl p-5">
+        <h3 class="font-cute text-lg font-bold text-slate-100 mb-1">📈 So sánh điểm tổng kết các môn</h3>
+        <p class="text-xs text-slate-400 mb-3">Hệ 10 sau khi tính đủ điểm quá trình, giữa kỳ, cuối kỳ và điểm cộng</p>
+        <div class="relative h-60 w-full">
+          <canvas id="gradesChart"></canvas>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Home screen guide modal -->
+  <div id="home-guide-modal" class="fixed inset-0 z-[105] bg-black/65 hidden items-center justify-center p-4">
+    <div class="pop-card rounded-3xl p-5 sm:p-6 max-w-md w-full border-sky-400/50">
+      <div class="flex items-center justify-between mb-3">
+        <h2 class="font-cute text-lg font-bold text-slate-100">📱 Lưu ra màn hình chính điện thoại</h2>
+        <button type="button" id="btn-close-home-guide" class="p-1.5 rounded-xl hover:bg-slate-800 text-slate-300"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+      <div class="space-y-3 text-xs text-slate-300">
+        <div class="p-3 rounded-2xl bg-[#0B1020]/70 border border-slate-700">
+          <p class="font-bold text-amber-300 mb-1">Bước 1: Mở web bằng link riêng</p>
+          <p>Bạn có thể tải file HTML này rồi đưa lên dịch vụ miễn phí như GitHub Pages hoặc Netlify Drop để có 1 đường link riêng chỉ mình bạn mở trên điện thoại.</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-[#0B1020]/70 border border-slate-700">
+          <p class="font-bold text-sky-300 mb-1">iPhone (Safari)</p>
+          <p>Mở link → bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên) → chọn <b>Thêm vào MH chính</b> → bấm <b>Thêm</b>.</p>
+        </div>
+        <div class="p-3 rounded-2xl bg-[#0B1020]/70 border border-slate-700">
+          <p class="font-bold text-violet-300 mb-1">Android (Chrome)</p>
+          <p>Mở link → bấm dấu <b>⋮</b> góc trên phải → chọn <b>Thêm vào màn hình chính</b> → bấm <b>Thêm</b>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings modal -->
+  <div id="settings-modal" class="fixed inset-0 z-[105] bg-black/65 hidden items-center justify-center p-4">
+    <div class="pop-card rounded-3xl p-5 sm:p-6 max-w-md w-full max-h-[90vh] overflow-y-auto border-violet-400/50">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="font-cute text-xl font-bold text-slate-100">⚙️ Cài đặt &amp; sao lưu</h2>
+        <button type="button" id="btn-close-settings" class="p-1.5 rounded-xl hover:bg-slate-800 text-slate-300"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <div class="space-y-4 text-xs">
+        <div class="p-3.5 rounded-2xl bg-[#0B1020]/70 border border-violet-400/40">
+          <p class="font-bold text-violet-200 mb-2">🔐 Mã PIN riêng tư (4 số)</p>
+          <div class="flex gap-2">
+            <input type="password" inputmode="numeric" maxlength="4" id="input-new-pin" placeholder="Nhập PIN mới (4 số)" class="flex-1 bg-[#141B34] text-slate-100 border border-slate-700 focus:border-violet-400 rounded-xl px-3 py-1.5 outline-none" />
+            <button type="button" id="btn-save-pin" class="pop-btn bg-violet-500 text-white rounded-xl px-3 py-1.5 font-bold">Lưu PIN</button>
+          </div>
+          <label class="flex items-center gap-2 mt-2.5 cursor-pointer">
+            <input type="checkbox" id="chk-require-pin" class="w-4 h-4 accent-violet-400" />
+            <span class="text-slate-300">Yêu cầu nhập PIN khi mở lại web</span>
+          </label>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-[#0B1020]/70 border border-sky-400/40">
+          <p class="font-bold text-sky-200 mb-1">💾 Sao lưu dữ liệu</p>
+          <p class="text-[11px] text-slate-400 mb-2.5">Dữ liệu lưu ngay trên trình duyệt này. Xuất file .json định kỳ để giữ lại khi đổi điện thoại hoặc máy tính.</p>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="btn-export-data" class="pop-btn bg-sky-400/20 text-sky-200 border-sky-400/40 rounded-xl px-3 py-1.5 font-bold flex items-center gap-1.5">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i> Xuất file .json
+            </button>
+            <label class="pop-btn bg-[#1C2545] text-slate-200 rounded-xl px-3 py-1.5 font-bold flex items-center gap-1.5 cursor-pointer">
+              <i data-lucide="upload" class="w-3.5 h-3.5"></i> Nhập file .json
+              <input type="file" id="input-import-data" accept="application/json" class="hidden" />
+            </label>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-2xl bg-amber-400/10 border border-amber-400/40">
+          <p class="font-bold text-amber-300 mb-1">🗑️ Đặt lại toàn bộ dữ liệu</p>
+          <p class="text-[11px] text-slate-400 mb-2">Xóa sạch dấu tích, heo đất, điểm rèn luyện và bảng điểm (không thể hoàn tác).</p>
+          <button type="button" id="btn-reset-all" class="pop-btn bg-[#1C2545] text-amber-300 border-amber-400/50 rounded-xl px-3 py-1.5 font-bold">Xóa &amp; làm lại</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add semester modal -->
+  <div id="semester-modal" class="fixed inset-0 z-[105] bg-black/65 hidden items-center justify-center p-4">
+    <div class="pop-card rounded-3xl p-5 max-w-xs w-full border-sky-400/50">
+      <h3 class="font-cute text-lg font-bold text-slate-100 mb-3">Thêm học kỳ mới</h3>
+      <input type="text" id="input-new-semester" placeholder="Ví dụ: HK2 2026-2027" class="w-full text-xs bg-[#0B1020] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-3 py-2 outline-none mb-4" />
+      <div class="flex gap-2">
+        <button type="button" id="btn-sem-cancel" class="pop-btn flex-1 bg-[#1C2545] text-slate-300 rounded-xl py-2 text-xs font-bold">Hủy</button>
+        <button type="button" id="btn-sem-save" class="pop-btn flex-1 bg-sky-400 text-[#0B1020] rounded-xl py-2 text-xs font-extrabold">Tạo kỳ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm modal -->
+  <div id="confirm-modal" class="fixed inset-0 z-[110] bg-black/65 hidden items-center justify-center p-4">
+    <div class="pop-card rounded-3xl p-5 max-w-xs w-full text-center border-amber-400/50">
+      <p id="confirm-text" class="text-sm font-bold text-slate-100 mb-4">Bạn chắc chắn chứ?</p>
+      <div class="flex gap-2 justify-center">
+        <button type="button" id="btn-confirm-cancel" class="pop-btn flex-1 bg-[#1C2545] text-slate-300 rounded-xl py-2 text-xs font-bold">Hủy</button>
+        <button type="button" id="btn-confirm-ok" class="pop-btn flex-1 bg-amber-400 text-[#0B1020] rounded-xl py-2 text-xs font-extrabold">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =====================================================
+    // 1. STATIC DATA: SCHEDULE & FULL UEL ĐRL TABLE
+    // =====================================================
+    const START_DATE_STR = '2026-12-18';
+
+    const WEEKLY_SCHEDULE = [
+      {
+        dayIndex: 0, short: 'T2', name: 'Thứ 2', tagline: 'khởi động tuần mới cực cháy ⚡',
+        sleepTarget: '23h15', wakeTarget: '6h10',
+        badgeColor: 'bg-sky-400/20 text-sky-200 border border-sky-400/40',
+        blocks: {
+          morning: '6h10 dậy → học UEL (sáng)',
+          afternoon: 'Học UEL (chiều) · 17h30–18h30 ăn tối trước khi tập, nghỉ nhẹ',
+          evening: '19h00–20h30 gym tối (1,5h) · 20h30–21h00 tắm rửa · 21h00–22h00 đọc trước bài T3 + ôn T2 · 22h00–23h00 game · 23h15 ngủ'
+        },
+        tasks: [
+          { id: 't2-1', slot: 'Sáng', text: '6h10 dậy → học UEL (sáng)', studyGate: false },
+          { id: 't2-2', slot: 'Chiều', text: 'Học UEL (chiều)', studyGate: false },
+          { id: 't2-3', slot: 'Chiều', text: '17h30–18h30: ăn tối trước khi tập, nghỉ nhẹ', studyGate: false },
+          { id: 't2-4', slot: 'Tối', text: '19h00–20h30: gym tối (1,5h) + tắm rửa (30p)', studyGate: false },
+          { id: 't2-5', slot: 'Tối', text: '21h00–22h00: đọc trước bài T3 + ôn nhanh bài vừa học T2', studyGate: true },
+          { id: 't2-6', slot: 'Thưởng', text: '22h00–23h00: chơi Sandy Bus / Skewer Jam → 23h15 ngủ', studyGate: false, isGame: true }
+        ]
+      },
+      {
+        dayIndex: 1, short: 'T3', name: 'Thứ 3', tagline: 'vừa học vừa làm VUS vẫn gọn gàng 💼',
+        sleepTarget: '23h15', wakeTarget: '6h10',
+        badgeColor: 'bg-violet-500/20 text-violet-200 border border-violet-400/40',
+        blocks: {
+          morning: '6h10 dậy → học UEL (sáng)',
+          afternoon: '12h00–13h00 ăn trưa, ngủ 30p · 13h30–15h00 ôn T2 & T3 + tiếng Anh · 16h45 đi làm VUS',
+          evening: 'Ca tối VUS → ăn tối, tắm rửa · 21h45–22h15 đọc trước bài T5 · 22h15–22h45 game 30p · 23h15 ngủ'
+        },
+        tasks: [
+          { id: 't3-1', slot: 'Sáng', text: '6h10 dậy → học UEL (sáng)', studyGate: false },
+          { id: 't3-2', slot: 'Trưa', text: '12h00–13h00: ăn trưa, ngủ trưa 30p', studyGate: false },
+          { id: 't3-3', slot: 'Chiều', text: '13h30–15h00: ôn bài T2 & T3 + học tiếng Anh', studyGate: false },
+          { id: 't3-4', slot: 'Chiều', text: '16h45: đi làm VUS (ca tối) → về ăn tối, tắm rửa', studyGate: false },
+          { id: 't3-5', slot: 'Tối', text: '21h45–22h15: đọc trước bài T5', studyGate: true },
+          { id: 't3-6', slot: 'Thưởng', text: '22h15–22h45: chơi game 30p → 23h15 ngủ', studyGate: false, isGame: true }
+        ]
+      },
+      {
+        dayIndex: 2, short: 'T4', name: 'Thứ 4', tagline: 'nạp sâu kiến thức & lau nhà thơm tho 🧼',
+        sleepTarget: '23h15', wakeTarget: '7h30',
+        badgeColor: 'bg-amber-400/20 text-amber-200 border border-amber-400/40',
+        blocks: {
+          morning: '7h30 dậy → gym sáng (1,5h)',
+          afternoon: '10h00–10h45 lau nhà (45p) · 12h00–13h30 ăn trưa, ngủ 30p · 14h00–16h30 ôn sâu + tiếng Anh',
+          evening: '19h00–20h30 ôn tổng hợp + kiểm tra đọc trước T5 · 21h00–22h45 game/giải trí · 23h15 ngủ'
+        },
+        tasks: [
+          { id: 't4-1', slot: 'Sáng', text: '7h30 dậy → gym sáng (1,5h)', studyGate: false },
+          { id: 't4-2', slot: 'Trưa', text: '10h00–10h45: lau nhà (45p)', studyGate: false },
+          { id: 't4-3', slot: 'Trưa', text: '12h00–13h30: ăn trưa, ngủ trưa 30p', studyGate: false },
+          { id: 't4-4', slot: 'Chiều', text: '14h00–16h30: ôn bài sâu (môn khó) + tự học tiếng Anh', studyGate: false },
+          { id: 't4-5', slot: 'Tối', text: '19h00–20h30: ôn tổng hợp + kiểm tra phần đọc trước bài T5', studyGate: true },
+          { id: 't4-6', slot: 'Thưởng', text: '21h00–22h45: chơi game / giải trí → 23h15 ngủ', studyGate: false, isGame: true }
+        ]
+      },
+      {
+        dayIndex: 3, short: 'T5', name: 'Thứ 5', tagline: 'vượt ải giữa tuần gọn gàng 🚀',
+        sleepTarget: '23h15', wakeTarget: '6h10',
+        badgeColor: 'bg-violet-500/20 text-violet-200 border border-violet-400/40',
+        blocks: {
+          morning: '6h10 dậy → học UEL (tiết 1–3)',
+          afternoon: 'Nghỉ tiết 3–7: ăn trưa, ngủ 30p + ôn sáng T5 · tiết 7+: UEL · 16h45 đi làm VUS',
+          evening: 'Ca tối VUS → ăn tối, tắm rửa · 21h45–22h15 đọc trước bài T6 · 22h15–22h45 game 30p · 23h15 ngủ'
+        },
+        tasks: [
+          { id: 't5-1', slot: 'Sáng', text: '6h10 dậy → học UEL (tiết 1–3)', studyGate: false },
+          { id: 't5-2', slot: 'Trưa', text: 'Nghỉ tiết 3–7: ăn trưa, ngủ trưa 30p + ôn nhanh sáng T5', studyGate: false },
+          { id: 't5-3', slot: 'Chiều', text: 'Tiết 7+: học UEL → 16h45 đi làm VUS', studyGate: false },
+          { id: 't5-4', slot: 'Tối', text: 'Làm ca tối VUS → về ăn tối, tắm rửa', studyGate: false },
+          { id: 't5-5', slot: 'Tối', text: '21h45–22h15: đọc trước bài T6', studyGate: true },
+          { id: 't5-6', slot: 'Thưởng', text: '22h15–22h45: chơi game 30p → 23h15 ngủ', studyGate: false, isGame: true }
+        ]
+      },
+      {
+        dayIndex: 4, short: 'T6', name: 'Thứ 6', tagline: 'tổng ôn chốt tuần, tối chơi thoải mái hơn 🎉',
+        sleepTarget: '23h30', wakeTarget: '6h10',
+        badgeColor: 'bg-sky-400/20 text-sky-200 border border-sky-400/40',
+        blocks: {
+          morning: '6h10 dậy → học UEL (sáng)',
+          afternoon: '12h00–13h30 ăn trưa, ngủ 30p · gym chiều (1,5h) → về tắm rửa',
+          evening: '19h30–21h30 ôn T5 & T6 + tổng ôn tiếng Anh tuần · 21h30–23h00 game thoải mái hơn · 23h30 ngủ'
+        },
+        tasks: [
+          { id: 't6-1', slot: 'Sáng', text: '6h10 dậy → học UEL (sáng)', studyGate: false },
+          { id: 't6-2', slot: 'Trưa', text: '12h00–13h30: ăn trưa, ngủ trưa 30p', studyGate: false },
+          { id: 't6-3', slot: 'Chiều', text: 'Gym chiều (1,5h) (xong về tắm rửa)', studyGate: false },
+          { id: 't6-4', slot: 'Tối', text: '19h30–21h30: ôn bài T5 & T6 + tổng ôn tiếng Anh tuần', studyGate: true },
+          { id: 't6-5', slot: 'Thưởng', text: '21h30–23h00: chơi game thoải mái hơn → 23h30 ngủ', studyGate: false, isGame: true }
+        ]
+      },
+      {
+        dayIndex: 5, short: 'T7', name: 'Thứ 7', tagline: 'làm VUS xịn, tối chill & ngủ sớm 🌙',
+        sleepTarget: '22h30', wakeTarget: '6h45',
+        badgeColor: 'bg-amber-400/20 text-amber-200 border border-amber-400/40',
+        blocks: {
+          morning: '6h45 dậy → 7h30–12h00 làm VUS',
+          afternoon: 'Ăn trưa, nghỉ ngơi → gym chiều (1,5h) (cập nhật theo lịch nếu có)',
+          evening: 'Nghỉ ngơi, đi chơi / xem phim / chơi game · 22h30 ngủ (để 5h sáng CN dậy gym)'
+        },
+        tasks: [
+          { id: 't7-1', slot: 'Sáng', text: '6h45 dậy → 7h30–12h00: làm VUS', studyGate: false },
+          { id: 't7-2', slot: 'Chiều', text: 'Ăn trưa, nghỉ ngơi → gym chiều (1,5h)', studyGate: false },
+          { id: 't7-3', slot: 'Thưởng', text: 'Tối: nghỉ ngơi, đi chơi / xem phim / chơi game', studyGate: false, isGame: true },
+          { id: 't7-4', slot: 'Ngủ', text: '22h30 ngủ đúng giờ (chuẩn bị 5h sáng CN gym)', studyGate: false }
+        ]
+      },
+      {
+        dayIndex: 6, short: 'CN', name: 'Chủ Nhật', tagline: 'chiến thần 4h45 dậy gym & reset tuần mới 🔥',
+        sleepTarget: '23h00', wakeTarget: '4h45',
+        badgeColor: 'bg-violet-500/20 text-violet-200 border border-violet-400/40',
+        blocks: {
+          morning: '4h45 dậy → 5h00–6h30 gym sáng · 7h30–12h00 làm VUS',
+          afternoon: 'Ăn trưa → ngủ bù trưa (1–2 tiếng)',
+          evening: '16h00–18h00 ôn tuần cũ & đọc trước bài T2 · tối nghỉ ngơi, chơi game · 23h00 ngủ'
+        },
+        tasks: [
+          { id: 'cn-1', slot: 'Sáng', text: '4h45 dậy → 5h00–6h30: gym sáng', studyGate: false },
+          { id: 'cn-2', slot: 'Sáng', text: '7h30–12h00: làm VUS', studyGate: false },
+          { id: 'cn-3', slot: 'Trưa', text: 'Ăn trưa → ngủ bù trưa (1–2 tiếng)', studyGate: false },
+          { id: 'cn-4', slot: 'Chiều', text: '16h00–18h00: ôn bài tuần cũ & đọc trước bài T2', studyGate: true },
+          { id: 'cn-5', slot: 'Thưởng', text: 'Tối: nghỉ ngơi, chơi game → 23h00 ngủ', studyGate: false, isGame: true }
+        ]
+      }
+    ];
+
+    const DRL_SECTIONS = [
+      {
+        id: 1, title: '1. Chấp hành pháp luật, nội quy, quy chế', shortTitle: 'Nội quy', max: 25,
+        groups: [
+          {
+            subtitle: 'Tiêu chí đánh giá',
+            items: [
+              { code: 'CT1101N', name: 'Chấp hành pháp luật và quy định của Nhà nước', label: '5', type: 'single', pts: 5 },
+              { code: 'CT1201N', name: 'Chấp hành nội quy, quy chế của trường', label: '7', type: 'single', pts: 7 },
+              { code: 'CT1301N', name: 'Tham gia Tuần sinh hoạt công dân', label: '5', type: 'single', pts: 5 },
+              { code: 'CT1302N', name: 'Tham gia đối thoại sinh viên cấp trường', label: '5', type: 'single', pts: 5 },
+              { code: 'CT1303N', name: 'Tham gia đối thoại sinh viên cấp khoa', label: '3', type: 'single', pts: 3 },
+              { code: 'CT1304N', name: 'Tham gia đầy đủ sinh hoạt lớp, chi Đoàn, chi Hội', label: '6', type: 'single', pts: 6 },
+              { code: 'CT1305N', name: 'Khai báo thông tin liên lạc, nơi cư trú', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT1306N', name: 'Tham gia khảo sát, lấy ý kiến sinh viên', label: 'Theo hoạt động', type: 'custom' }
+            ]
+          },
+          {
+            subtitle: 'Điểm trừ',
+            isPenalty: true,
+            items: [
+              { code: 'CT1402N', name: 'Vi phạm pháp luật, an ninh, giao thông có biên bản xử phạt', label: '-15/lần', type: 'penalty', pts: 15 },
+              { code: 'CT1403N', name: 'Bị nhắc nhở, lập biên bản vi phạm', label: '-10/lần', type: 'penalty', pts: 10 },
+              { code: 'CT1404N', name: 'Không tham gia Tuần sinh hoạt công dân', label: '-5', type: 'penaltySingle', pts: 5 },
+              { code: 'CT1405N', name: 'Không tham gia bảo hiểm y tế', label: '-10', type: 'penaltySingle', pts: 10 },
+              { code: 'CT1406N', name: 'Không cập nhật hồ sơ sinh viên', label: '-10/lần', type: 'penalty', pts: 10 },
+              { code: 'CT1407N', name: 'Ngoại trú tại khu quy hoạch Khu đô thị ĐHQG-HCM', label: '-15/lần', type: 'penalty', pts: 15 },
+              { code: 'CT1408N', name: 'Vắng hoạt động đã đăng ký không lý do (cấp trường/cấp khoa)', label: '-5/-3 mỗi lần', type: 'penaltyChoice', choices: [{ text: 'Cấp trường (-5)', pts: 5 }, { text: 'Cấp khoa (-3)', pts: 3 }] }
+            ]
+          }
+        ]
+      },
+      {
+        id: 2, title: '2. Trách nhiệm, tinh thần và thái độ học tập', shortTitle: 'Học tập', max: 20,
+        groups: [
+          {
+            subtitle: '2.1. Kết quả học tập',
+            items: [
+              { code: 'CT2101N', name: 'Học lực xuất sắc', label: '10', type: 'single', pts: 10 },
+              { code: 'CT2102N', name: 'Học lực giỏi', label: '7', type: 'single', pts: 7 },
+              { code: 'CT2103N', name: 'Học lực khá', label: '4', type: 'single', pts: 4 },
+              { code: 'CT2104N', name: 'Học lực trung bình khá/trung bình', label: '2', type: 'single', pts: 2 },
+              { code: 'CT2105N', name: 'Tham gia trên 80% thời gian lên lớp, học tập tích cực', label: '2', type: 'single', pts: 2 },
+              { code: 'CT2106N', name: 'Đạt chuẩn ngoại ngữ năm nhất/năm hai/năm ba', label: '3/2/1', type: 'choice', choices: [{ text: 'Năm nhất (+3)', pts: 3 }, { text: 'Năm hai (+2)', pts: 2 }, { text: 'Năm ba (+1)', pts: 1 }] },
+              { code: 'CT2107N', name: 'Đạt chuẩn năng lực số năm nhất/năm hai/năm ba', label: '3/2/1', type: 'choice', choices: [{ text: 'Năm nhất (+3)', pts: 3 }, { text: 'Năm hai (+2)', pts: 2 }, { text: 'Năm ba (+1)', pts: 1 }] },
+              { code: 'CT2108N', name: 'Học môn bằng tiếng Anh đạt từ 7.0', label: '2', type: 'single', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '2.2. Nghiên cứu khoa học',
+            items: [
+              { code: 'CT2201N', name: 'Hoàn thành đề tài nghiên cứu khoa học cấp khoa', label: '3', type: 'single', pts: 3 },
+              { code: 'CT2202N', name: 'Tập huấn kỹ năng nghiên cứu khoa học', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2203N', name: 'Bài viết khoa học cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT2204N', name: 'Hội thảo, workshop, webinar nghiên cứu khoa học', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2205N', name: 'Tham gia CLB học thuật, khởi nghiệp', label: '3', type: 'single', pts: 3 },
+              { code: 'CT2206N', name: 'Hoạt động phát sinh phù hợp', label: '2', type: 'single', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '2.3. Cuộc thi học thuật',
+            items: [
+              { code: 'CT2301N', name: 'Tham gia hoặc tổ chức cuộc thi học thuật cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT2302N', name: 'Cổ vũ cuộc thi học thuật có đội trường tham gia', label: '+2/lần', type: 'repeat', pts: 2 },
+              { code: 'CT2303N', name: 'Hoạt động phát sinh phù hợp', label: 'Theo hoạt động', type: 'custom' }
+            ]
+          },
+          {
+            subtitle: '2.4. Phấn đấu học tập',
+            items: [
+              { code: 'CT2401N', name: 'Điểm trung bình học kỳ tăng so với học kỳ trước', label: '2', type: 'single', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '2.5. Kỹ năng và giao lưu doanh nghiệp',
+            items: [
+              { code: 'CT2501N', name: 'Giao lưu doanh nghiệp cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT2502N', name: 'Tham quan doanh nghiệp', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2503N', name: 'Tham gia hoạt động sử dụng tiếng Anh', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2504N', name: 'Giao lưu văn hóa, hội nhập quốc tế', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2505N', name: 'Khóa học kỹ năng mềm, kỹ năng sống, kỹ năng nghề nghiệp', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2506N', name: 'Tập huấn chuyên môn, nghiệp vụ, kỹ năng tìm việc', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2507N', name: 'Hoạt động phát sinh phù hợp', label: '2', type: 'single', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '2.6. Thực tập và việc làm',
+            items: [
+              { code: 'CT2601N', name: 'Tham gia ngày hội việc làm', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT2602N', name: 'Thực tập, kiến tập tại doanh nghiệp', label: '5', type: 'single', pts: 5 },
+              { code: 'CT2603N', name: 'Có hợp đồng lao động', label: '7', type: 'single', pts: 7 },
+              { code: 'CT2604N', name: 'Hoạt động phát sinh phù hợp', label: '2', type: 'single', pts: 2 }
+            ]
+          }
+        ]
+      },
+      {
+        id: 3, title: '3. Hoạt động chính trị, xã hội, văn hóa, thể thao và tình nguyện', shortTitle: 'Hoạt động', max: 20,
+        groups: [
+          {
+            subtitle: '3.1. Hoạt động chính trị - xã hội',
+            items: [
+              { code: 'CT3101N', name: 'Tham gia hoạt động chính trị - xã hội, thời sự, học tập nghị quyết', label: 'Theo hoạt động', type: 'custom' },
+              { code: 'CT3102N', name: 'Tuyên truyền phòng chống tội phạm, tệ nạn xã hội', label: '+2/lần', type: 'repeat', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '3.2. Văn hóa, văn nghệ',
+            items: [
+              { code: 'CT3201N', name: 'Tham gia CLB văn hóa, văn nghệ', label: '3', type: 'single', pts: 3 },
+              { code: 'CT3202N', name: 'Tham gia giao lưu văn hóa, ngày hội sinh viên', label: 'Theo hoạt động', type: 'custom' },
+              { code: 'CT3203N', name: 'Dự thi, tổ chức hoặc biểu diễn văn nghệ cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT3204N', name: 'Cổ vũ cuộc thi văn nghệ', label: '+2/lần', type: 'repeat', pts: 2 },
+              { code: 'CT3205N', name: 'Hoạt động sáng tạo nghệ thuật', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT3206N', name: 'Hoạt động phát sinh phù hợp', label: '+2/lần', type: 'repeat', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '3.3. Thể dục, thể thao',
+            items: [
+              { code: 'CT3301N', name: 'Tập luyện thường xuyên ít nhất một môn thể thao', label: '3', type: 'single', pts: 3 },
+              { code: 'CT3302N', name: 'Tham gia CLB thể thao', label: '3', type: 'single', pts: 3 },
+              { code: 'CT3303N', name: 'Dự thi hoặc tổ chức giải thể thao cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT3304N', name: 'Cổ vũ giải đấu thể thao', label: '+2/lần', type: 'repeat', pts: 2 },
+              { code: 'CT3305N', name: 'Hoạt động phát triển sức khỏe thể chất', label: 'Theo hoạt động', type: 'custom' },
+              { code: 'CT3306N', name: 'Hoạt động phát sinh phù hợp', label: '+2/lần', type: 'repeat', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '3.4. Tình nguyện, công tác xã hội',
+            items: [
+              { code: 'CT3401N', name: 'Hoạt động Đoàn - Hội cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT3402N', name: 'Tham gia CLB tình nguyện, công tác xã hội', label: '3', type: 'single', pts: 3 },
+              { code: 'CT3403N', name: 'Hoạt động tình nguyện, phục vụ cộng đồng cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT3404N', name: 'Hoạt động tình nguyện ngoài trường', label: 'Theo hoạt động', type: 'custom' },
+              { code: 'CT3405N', name: 'Sinh viên thuộc hoàn cảnh đặc biệt theo quy định', label: 'Theo quy định', type: 'custom' },
+              { code: 'CT3406N', name: 'Hoạt động phát sinh phù hợp', label: '+2/lần', type: 'repeat', pts: 2 }
+            ]
+          },
+          {
+            subtitle: '3.5. Quảng bá hình ảnh trường',
+            items: [
+              { code: 'CT3501N', name: 'Xây dựng, quảng bá hình ảnh UEL và ĐHQG-HCM', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT3502N', name: 'Đại diện trường tham gia giao lưu, trao đổi sinh viên', label: 'Theo hoạt động', type: 'custom' }
+            ]
+          }
+        ]
+      },
+      {
+        id: 4, title: '4. Trách nhiệm công dân trong quan hệ cộng đồng', shortTitle: 'Cộng đồng', max: 15,
+        groups: [
+          {
+            subtitle: '4.1. Tuyên truyền chính sách, pháp luật',
+            items: [
+              { code: 'CT4101N', name: 'Tuyên truyền chủ trương, chính sách, pháp luật trong cộng đồng', label: '+3/lần', type: 'repeat', pts: 3 }
+            ]
+          },
+          {
+            subtitle: '4.2. Hoạt động xã hội và cộng đồng',
+            items: [
+              { code: 'CT4201N', name: 'Hoạt động xã hội được ghi nhận, biểu dương, khen thưởng', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT4202N', name: 'Tham gia hoạt động cộng đồng tại địa phương được ghi nhận', label: '3', type: 'single', pts: 3 },
+              { code: 'CT4203N', name: 'Giúp đỡ bạn bè, người khó khăn, được tập thể lớp công nhận', label: '2', type: 'single', pts: 2 },
+              { code: 'CT4204N', name: 'Hoạt động được huy động bằng văn bản cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT4205N', name: 'Được kết nạp Đảng hoặc chuyển Đảng chính thức', label: '5', type: 'single', pts: 5 }
+            ]
+          }
+        ]
+      },
+      {
+        id: 5, title: '5. Công tác lớp, Đoàn - Hội và thành tích xuất sắc', shortTitle: 'Lớp & thành tích', max: 20,
+        groups: [
+          {
+            subtitle: '5.1. Công tác cán bộ và tổ chức',
+            items: [
+              { code: 'CT5101N', name: 'Tham gia cấp ủy chi bộ sinh viên', label: '5', type: 'single', pts: 5 },
+              { code: 'CT5102N', name: 'Tham gia ban cán sự lớp', label: '4', type: 'single', pts: 4 },
+              { code: 'CT5103N', name: 'Ban chấp hành Đoàn - Hội cấp trường/cấp khoa', label: '5/3', type: 'choice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT5104N', name: 'Ban điều hành CLB, đội nhóm cấp trường/cấp khoa', label: '5/3', type: 'choice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT5105N', name: 'Quản lý, điều hành tổ chức khác cấp trường/cấp khoa', label: '5/3', type: 'choice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] }
+            ]
+          },
+          {
+            subtitle: '5.2. Hoạt động lớp, khoa, trường',
+            items: [
+              { code: 'CT5201N', name: 'Tham gia tích cực sinh hoạt lớp, chi Đoàn, chi Hội', label: '+3/lần', type: 'repeat', pts: 3 },
+              { code: 'CT5202N', name: 'Cộng tác viên phòng, khoa', label: '3', type: 'single', pts: 3 },
+              { code: 'CT5203N', name: 'Hoạt động phát sinh phù hợp', label: 'Theo hoạt động', type: 'custom' }
+            ]
+          },
+          {
+            subtitle: '5.3. Thành tích và khen thưởng',
+            items: [
+              { code: 'CT5301N', name: 'Thành tích, giải thưởng cấp trường/cấp khoa', label: '+5/+3 mỗi lần', type: 'repeatChoice', choices: [{ text: 'Cấp trường (+5)', pts: 5 }, { text: 'Cấp khoa (+3)', pts: 3 }] },
+              { code: 'CT5302N', name: 'Khen thưởng cấp ĐHQG-HCM hoặc tỉnh/thành phố', label: '+7/lần', type: 'repeat', pts: 7 },
+              { code: 'CT5303N', name: 'Khen thưởng cấp Bộ, quốc gia hoặc quốc tế', label: '+10/lần', type: 'repeat', pts: 10 }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const RANDOM_CHORES = [
+      'Dọn gọn bàn học', 'Rửa chén xong liền', 'Lau thêm 1 góc phòng',
+      'Gấp gọn quần áo', 'Phơi/thu đồ & dọn góc giường', 'Lau màn hình laptop & bàn phím'
+    ];
+
+    const STORAGE_KEY = 'discipline_tracker_uel_v2';
+
+    const DEFAULT_STATE = {
+      pin: '1812',
+      requirePin: true,
+      selectedDate: START_DATE_STR,
+      logs: {},
+      fines: [],
+      claimedWeeks: {},
+      gpaTarget: 3.6,
+      semesters: [
+        {
+          id: 'sem-1',
+          name: 'HK1 2026-2027',
+          subjects: [],
+          drlData: {} // code -> { checked, count, count2, choiceIdx, customPts }
+        }
+      ],
+      activeSemesterId: 'sem-1',
+      drlActivities: [] // { id, date, weekStart, title, code }
+    };
+
+    let state = loadState();
+    let pinBuffer = '';
+    let drlSectionFilter = 'all';
+    let weeklyChartInstance = null;
+    let gradesChartInstance = null;
+    let confirmCallback = null;
+
+    // =====================================================
+    // 2. HELPERS & PERSISTENCE
+    // =====================================================
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('discipline_tracker_uel_v1');
+        if (!raw) return JSON.parse(JSON.stringify(DEFAULT_STATE));
+        const p = JSON.parse(raw);
+        const merged = { ...JSON.parse(JSON.stringify(DEFAULT_STATE)), ...p };
+        if (!Array.isArray(merged.semesters) || merged.semesters.length === 0) {
+          merged.semesters = JSON.parse(JSON.stringify(DEFAULT_STATE.semesters));
+        }
+        if (!merged.semesters.some(s => s.id === merged.activeSemesterId)) {
+          merged.activeSemesterId = merged.semesters[0].id;
+        }
+        merged.semesters.forEach(s => {
+          if (!Array.isArray(s.subjects)) s.subjects = [];
+          if (!s.drlData || typeof s.drlData !== 'object') s.drlData = {};
+        });
+        if (!Array.isArray(merged.drlActivities)) merged.drlActivities = [];
+        return merged;
+      } catch (e) {
+        return JSON.parse(JSON.stringify(DEFAULT_STATE));
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {}
+    }
+
+    function getActiveSemester() {
+      return state.semesters.find(s => s.id === state.activeSemesterId) || state.semesters[0];
+    }
+
+    function parseDate(str) {
+      const [y, m, d] = str.split('-').map(Number);
+      return new Date(y, m - 1, d);
+    }
+
+    function formatDateStr(date) {
+      return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`;
+    }
+
+    function formatVNDate(str) {
+      const d = parseDate(str);
+      return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`;
+    }
+
+    function addDays(str, delta) {
+      const d = parseDate(str);
+      d.setDate(d.getDate() + delta);
+      return formatDateStr(d);
+    }
+
+    function getScheduleForDate(str) {
+      const jsDay = parseDate(str).getDay();
+      return WEEKLY_SCHEDULE[jsDay === 0 ? 6 : jsDay - 1];
+    }
+
+    function getWeekStart(str) {
+      const d = parseDate(str);
+      const jsDay = d.getDay();
+      d.setDate(d.getDate() + (jsDay === 0 ? -6 : 1 - jsDay));
+      return formatDateStr(d);
+    }
+
+    function getDayLog(str) {
+      if (!state.logs[str]) {
+        state.logs[str] = { tasks: {}, sleepOk: false, wakeOk: false, skipPreview: false, lateSleep: false, phoneAway: false, note: '' };
+      }
+      return state.logs[str];
+    }
+
+    function getDayPoint(str) {
+      const l = state.logs[str];
+      return l && l.sleepOk && l.wakeOk ? 1 : 0;
+    }
+
+    function formatVND(num) {
+      return Number(num || 0).toLocaleString('vi-VN') + 'đ';
+    }
+
+    function showToast(msg, type = 'success') {
+      const c = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const cls = type === 'success'
+        ? 'bg-[#141B34] border-sky-400 text-sky-200'
+        : type === 'warn'
+        ? 'bg-[#141B34] border-amber-400 text-amber-200'
+        : 'bg-[#141B34] border-violet-400 text-violet-200';
+      el.className = `pointer-events-auto border-2 rounded-2xl px-3.5 py-2.5 text-xs font-bold shadow-lg ${cls} transition-all duration-300`;
+      el.textContent = msg;
+      c.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateX(12px)';
+        setTimeout(() => el.remove(), 300);
+      }, 2600);
+    }
+
+    function fireConfetti() {
+      if (typeof confetti === 'function') {
+        confetti({
+          particleCount: 65,
+          spread: 65,
+          origin: { y: 0.7 },
+          colors: ['#FACC15', '#8B5CF6', '#38BDF8', '#E2E8F0']
+        });
+      }
+    }
+
+    function openConfirm(text, onOk) {
+      document.getElementById('confirm-text').textContent = text;
+      confirmCallback = onOk;
+      const m = document.getElementById('confirm-modal');
+      m.classList.remove('hidden'); m.classList.add('flex');
+    }
+    function closeConfirm() {
+      const m = document.getElementById('confirm-modal');
+      m.classList.add('hidden'); m.classList.remove('flex');
+      confirmCallback = null;
+    }
+
+    // =====================================================
+    // 3. CALCULATIONS: ĐRL & GRADES
+    // =====================================================
+    function getDrlEntry(sem, code) {
+      if (!sem.drlData[code]) {
+        sem.drlData[code] = { checked: false, count: 0, counts: [0, 0, 0], choiceIdx: 0, customPts: 0 };
+      }
+      return sem.drlData[code];
+    }
+
+    function calcDrlItemPoints(item, entry) {
+      if (!entry) return 0;
+      if (item.type === 'single') return entry.checked ? item.pts : 0;
+      if (item.type === 'repeat') return (entry.count || 0) * item.pts;
+      if (item.type === 'choice') {
+        if (!entry.checked) return 0;
+        const ch = item.choices[entry.choiceIdx || 0] || item.choices[0];
+        return ch.pts;
+      }
+      if (item.type === 'repeatChoice') {
+        return item.choices.reduce((sum, ch, idx) => sum + ((entry.counts && entry.counts[idx]) || 0) * ch.pts, 0);
+      }
+      if (item.type === 'custom') return Number(entry.customPts || 0);
+      if (item.type === 'penalty') return -((entry.count || 0) * item.pts);
+      if (item.type === 'penaltySingle') return entry.checked ? -item.pts : 0;
+      if (item.type === 'penaltyChoice') {
+        return -item.choices.reduce((sum, ch, idx) => sum + ((entry.counts && entry.counts[idx]) || 0) * ch.pts, 0);
+      }
+      return 0;
+    }
+
+    function calcDrlTotals(sem) {
+      let total = 0;
+      const sections = DRL_SECTIONS.map(sec => {
+        let raw = 0;
+        let penalty = 0;
+        sec.groups.forEach(g => {
+          g.items.forEach(item => {
+            const p = calcDrlItemPoints(item, sem.drlData[item.code]);
+            if (p < 0) penalty += p;
+            else raw += p;
+          });
+        });
+        const capped = Math.max(0, Math.min(sec.max, raw + penalty));
+        total += capped;
+        return { id: sec.id, shortTitle: sec.shortTitle, max: sec.max, raw, penalty, capped };
+      });
+      return { total: Math.min(100, total), sections };
+    }
+
+    function getDrlRank(score) {
+      if (score >= 90) return 'Xuất sắc';
+      if (score >= 80) return 'Tốt';
+      if (score >= 65) return 'Khá';
+      if (score >= 50) return 'Trung bình';
+      return 'Yếu';
+    }
+
+    function calcSubjectResult(subj) {
+      const qtPct = Math.max(0, Math.min(50, Number(subj.qtPct || 0)));
+      const gkPct = 50 - qtPct;
+      const ckPct = 50;
+      const bonusTotal = Number(subj.bonusCount || 0) * Number(subj.bonusVal || 0);
+      let qt = Number(subj.qtScore || 0);
+      let gk = Number(subj.gkScore || 0);
+      let ck = Number(subj.ckScore || 0);
+      const target = subj.bonusTarget || 'qt';
+
+      if (target === 'qt') qt = Math.min(10, qt + bonusTotal);
+      if (target === 'gk') gk = Math.min(10, gk + bonusTotal);
+
+      let final10 = (qt * qtPct + gk * gkPct + ck * ckPct) / 100;
+      if (target === 'total') final10 = Math.min(10, final10 + bonusTotal);
+      final10 = Math.max(0, Math.min(10, Math.round(final10 * 100) / 100));
+
+      let gpa4 = 0, letter = 'F';
+      if (final10 >= 9.0) { gpa4 = 4.0; letter = 'A+'; }
+      else if (final10 >= 8.5) { gpa4 = 3.7; letter = 'A'; }
+      else if (final10 >= 8.0) { gpa4 = 3.5; letter = 'B+'; }
+      else if (final10 >= 7.0) { gpa4 = 3.0; letter = 'B'; }
+      else if (final10 >= 6.5) { gpa4 = 2.5; letter = 'C+'; }
+      else if (final10 >= 5.5) { gpa4 = 2.0; letter = 'C'; }
+      else if (final10 >= 5.0) { gpa4 = 1.5; letter = 'D+'; }
+      else if (final10 >= 4.0) { gpa4 = 1.0; letter = 'D'; }
+      return { qtPct, gkPct, ckPct, bonusTotal, final10, gpa4, letter };
+    }
+
+    function calcSemesterStats(sem) {
+      let credits = 0, sum10 = 0, sum4 = 0;
+      sem.subjects.forEach(subj => {
+        const cr = Math.max(0, Number(subj.credits || 0));
+        if (cr === 0) return;
+        const r = calcSubjectResult(subj);
+        credits += cr;
+        sum10 += r.final10 * cr;
+        sum4 += r.gpa4 * cr;
+      });
+      return {
+        credits,
+        avg10: credits ? sum10 / credits : 0,
+        gpa4: credits ? sum4 / credits : 0
+      };
+    }
+
+    function calcCumulativeStats() {
+      let credits = 0, sum4 = 0;
+      state.semesters.forEach(sem => {
+        sem.subjects.forEach(subj => {
+          const cr = Math.max(0, Number(subj.credits || 0));
+          if (cr === 0) return;
+          credits += cr;
+          sum4 += calcSubjectResult(subj).gpa4 * cr;
+        });
+      });
+      return { credits, gpa4: credits ? sum4 / credits : 0 };
+    }
+
+    // =====================================================
+    // 4. LOCK SCREEN
+    // =====================================================
+    function updatePinDots() {
+      document.querySelectorAll('#pin-dots span').forEach((dot, i) => {
+        dot.className = i < pinBuffer.length
+          ? 'w-4 h-4 rounded-full border-2 border-amber-300 bg-amber-300 scale-110 transition-all shadow-[0_0_8px_#FACC15]'
+          : 'w-4 h-4 rounded-full border-2 border-slate-500 bg-transparent transition-all';
+      });
+    }
+    function showLockScreen() {
+      pinBuffer = '';
+      document.getElementById('pin-error').textContent = '';
+      document.getElementById('pin-hint').style.display = state.pin === '1812' ? 'block' : 'none';
+      updatePinDots();
+      document.getElementById('lock-screen').classList.remove('hidden');
+    }
+    function hideLockScreen() {
+      document.getElementById('lock-screen').classList.add('hidden');
+    }
+    function handlePinDigit(d) {
+      if (pinBuffer.length >= 4) return;
+      pinBuffer += d;
+      document.getElementById('pin-error').textContent = '';
+      updatePinDots();
+      if (pinBuffer.length === 4) {
+        if (pinBuffer === state.pin) {
+          setTimeout(() => { hideLockScreen(); showToast('Chào mừng bạn quay lại! Chiến tiếp nào ⚡'); }, 120);
+        } else {
+          document.getElementById('pin-error').textContent = 'Sai mã PIN rồi, thử lại nhe.';
+          setTimeout(() => { pinBuffer = ''; updatePinDots(); }, 350);
+        }
+      }
+    }
+
+    // =====================================================
+    // 5. RENDER FUNCTIONS
+    // =====================================================
+    function computeWeekPoints(weekStartStr) {
+      let pts = 0;
+      for (let i = 0; i < 7; i++) pts += getDayPoint(addDays(weekStartStr, i));
+      return pts;
+    }
+
+    function computeMonthStats() {
+      let okDays = 0;
+      for (let i = 0; i < 28; i++) if (getDayPoint(addDays(START_DATE_STR, i)) === 1) okDays++;
+      return { okDays, pct: Math.round((okDays / 28) * 100) };
+    }
+
+    function computeStreak() {
+      let streak = 0;
+      let cursor = state.selectedDate;
+      if (getDayPoint(cursor) !== 1) cursor = addDays(cursor, -1);
+      while (getDayPoint(cursor) === 1) {
+        streak++;
+        cursor = addDays(cursor, -1);
+      }
+      return streak;
+    }
+
+    function renderAll() {
+      renderTodayTab();
+      renderScheduleTab();
+      renderRewardsTab();
+      renderDrlTab();
+      renderGradesTab();
+      document.getElementById('header-streak').textContent = `${computeStreak()} ngày`;
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderTodayTab() {
+      const dateStr = state.selectedDate;
+      const sched = getScheduleForDate(dateStr);
+      const log = getDayLog(dateStr);
+      const prevLog = state.logs[addDays(dateStr, -1)];
+      const weekStart = getWeekStart(dateStr);
+
+      document.getElementById('recovery-banner').classList.toggle('hidden', !(prevLog && (prevLog.lateSleep || prevLog.skipPreview)));
+
+      const diffDays = Math.floor((parseDate(dateStr) - parseDate(START_DATE_STR)) / 86400000);
+      const weekNum = diffDays >= 0 ? Math.floor(diffDays / 7) + 1 : 0;
+      document.getElementById('today-date-label').textContent = `${weekNum > 0 ? `Tuần ${weekNum}` : 'Trước 18/12'} · ${formatVNDate(dateStr)}`;
+      document.getElementById('today-title').textContent = `${sched.name} — ${sched.tagline}`;
+
+      const pillsEl = document.getElementById('week-pills');
+      pillsEl.innerHTML = '';
+      for (let i = 0; i < 7; i++) {
+        const dStr = addDays(weekStart, i);
+        const s = WEEKLY_SCHEDULE[i];
+        const pt = getDayPoint(dStr);
+        const isSel = dStr === dateStr;
+        const dObj = parseDate(dStr);
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `rounded-2xl py-2 px-1 flex flex-col items-center justify-center border-2 transition ${
+          isSel
+            ? 'bg-gradient-to-b from-violet-500 to-sky-500 text-[#0B1020] border-amber-300'
+            : pt === 1
+            ? 'bg-amber-400/15 text-amber-200 border-amber-400/40 hover:border-amber-300'
+            : 'bg-[#0B1020]/60 text-slate-300 border-slate-700 hover:border-violet-400'
+        }`;
+        btn.innerHTML = `<span class="text-[11px] font-bold">${s.short}</span><span class="text-xs font-extrabold">${dObj.getDate()}/${dObj.getMonth() + 1}</span><span class="text-[10px] leading-none mt-0.5">${pt === 1 ? '⭐' : '·'}</span>`;
+        btn.addEventListener('click', () => { state.selectedDate = dStr; saveState(); renderAll(); });
+        pillsEl.appendChild(btn);
+      }
+
+      // Game gate
+      const studyTasks = sched.tasks.filter(t => t.studyGate);
+      const studyDone = studyTasks.every(t => !!log.tasks[t.id]);
+      const bannedToday = !!(prevLog && prevLog.lateSleep);
+      const gameIcon = document.getElementById('game-gate-icon');
+      const gameStatus = document.getElementById('game-gate-status');
+      const gameDesc = document.getElementById('game-gate-desc');
+
+      if (bannedToday) {
+        gameIcon.textContent = '🚫';
+        gameStatus.textContent = 'Cấm game 1 ngày';
+        gameStatus.className = 'font-cute text-base font-bold text-amber-300 leading-tight';
+        gameDesc.textContent = 'Phạt do hôm qua ngủ quá 23h30.';
+      } else if (studyTasks.length === 0 || studyDone) {
+        gameIcon.textContent = '🎮';
+        gameStatus.textContent = 'Đã mở khóa';
+        gameStatus.className = 'font-cute text-base font-bold text-sky-300 leading-tight';
+        gameDesc.textContent = studyTasks.length === 0 ? 'Ngày xả hơi · nhớ ngủ 22h30.' : 'Xong nhiệm vụ học rồi, chơi vui nha.';
+      } else {
+        gameIcon.textContent = '🔒';
+        gameStatus.textContent = 'Đang khóa';
+        gameStatus.className = 'font-cute text-base font-bold text-slate-100 leading-tight';
+        gameDesc.textContent = 'Check xong mục đọc trước & ôn bài nhé.';
+      }
+
+      // Phone away
+      const phoneBtn = document.getElementById('btn-phone-away');
+      phoneBtn.textContent = log.phoneAway ? '☑ Đã sạc xa giường' : '☐ Đã sạc xa giường';
+      phoneBtn.className = log.phoneAway
+        ? 'mt-1.5 text-[11px] font-bold px-2 py-1 rounded-lg border border-amber-300 bg-amber-400 text-[#0B1020] transition text-left truncate'
+        : 'mt-1.5 text-[11px] font-bold px-2 py-1 rounded-lg border border-amber-400/40 bg-[#0B1020]/60 text-amber-100 hover:bg-amber-400/20 transition text-left truncate';
+
+      // Week points
+      const wkPts = computeWeekPoints(weekStart);
+      document.getElementById('week-points-val').textContent = wkPts;
+      document.getElementById('week-points-bar').style.width = `${Math.min(100, (wkPts / 7) * 100)}%`;
+
+      // Weekly DRL activity status
+      const wkActs = state.drlActivities.filter(a => a.weekStart === weekStart);
+      const drlCardIcon = document.getElementById('today-drl-icon');
+      const drlCardStatus = document.getElementById('today-drl-status');
+      if (wkActs.length >= 1) {
+        drlCardIcon.textContent = '🌟';
+        drlCardStatus.textContent = `Đạt (${wkActs.length} HĐ)`;
+        drlCardStatus.className = 'font-cute text-base font-bold text-amber-300 leading-tight';
+      } else {
+        drlCardIcon.textContent = '🎯';
+        drlCardStatus.textContent = 'Chưa có tuần này';
+        drlCardStatus.className = 'font-cute text-sm font-bold text-slate-200 leading-tight';
+      }
+
+      // Daily tasks
+      const listEl = document.getElementById('daily-tasks-list');
+      listEl.innerHTML = '';
+      let doneCount = 0;
+
+      sched.tasks.forEach(task => {
+        const checked = !!log.tasks[task.id];
+        if (checked) doneCount++;
+        const isLockedGame = task.isGame && (bannedToday || (studyTasks.length > 0 && !studyDone));
+
+        const slotBadge =
+          task.slot === 'Sáng' ? 'bg-sky-400/20 text-sky-200' :
+          task.slot === 'Trưa' ? 'bg-amber-400/20 text-amber-200' :
+          task.slot === 'Chiều' ? 'bg-violet-500/20 text-violet-200' :
+          task.slot === 'Thưởng' ? 'bg-amber-400/25 text-amber-200' :
+          'bg-slate-700 text-slate-200';
+
+        const row = document.createElement('label');
+        row.className = `flex items-start gap-3 p-3 rounded-2xl border-2 transition cursor-pointer ${
+          checked
+            ? 'bg-sky-400/10 border-sky-400/50 text-slate-400'
+            : isLockedGame
+            ? 'bg-[#0B1020]/50 border-dashed border-slate-700 text-slate-500'
+            : task.studyGate
+            ? 'bg-amber-400/10 border-amber-400/60'
+            : 'bg-[#0B1020]/60 border-slate-700/80 hover:border-violet-400'
+        }`;
+        row.innerHTML = `
+          <input type="checkbox" class="mt-0.5 w-5 h-5 accent-amber-400 shrink-0" ${checked ? 'checked' : ''} />
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-1.5 flex-wrap mb-0.5">
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${slotBadge}">${task.slot}</span>
+              ${task.studyGate ? '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-400 text-[#0B1020]">🔑 Mở khóa game</span>' : ''}
+              ${isLockedGame ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-violet-500/25 text-violet-200">${bannedToday ? 'Bị cấm hôm nay' : 'Đang khóa'}</span>` : ''}
+            </div>
+            <p class="text-xs sm:text-sm font-semibold ${checked ? 'line-through' : 'text-slate-100'}">${task.text}</p>
+          </div>
+        `;
+        row.querySelector('input').addEventListener('change', (e) => {
+          const prevStudyDone = studyTasks.every(t => !!log.tasks[t.id]);
+          log.tasks[task.id] = e.target.checked;
+          if (task.studyGate && e.target.checked && studyTasks.every(t => !!log.tasks[t.id]) && !prevStudyDone && !bannedToday) {
+            fireConfetti();
+            showToast('Đỉnh quá! Đã mở khóa Sandy Bus / Skewer Jam 🎮');
+          }
+          saveState(); renderAll();
+        });
+        listEl.appendChild(row);
+      });
+
+      const pct = sched.tasks.length ? Math.round((doneCount / sched.tasks.length) * 100) : 0;
+      document.getElementById('daily-progress-badge').textContent = `${doneCount}/${sched.tasks.length} xong (${pct}%)`;
+      document.getElementById('daily-progress-bar').style.width = `${pct}%`;
+
+      // Sleep & wake
+      const penaltyEarlyWake = !!(prevLog && prevLog.skipPreview);
+      document.getElementById('sleep-target-note').textContent = penaltyEarlyWake
+        ? `⚠️ Phạt hôm qua quên đọc bài → sáng nay dậy 5h40 · tối ngủ trước ${sched.sleepTarget}`
+        : `Mục tiêu hôm nay: ngủ trước ${sched.sleepTarget} · dậy ${sched.wakeTarget}`;
+      document.getElementById('chk-sleep-ok').checked = !!log.sleepOk;
+      document.getElementById('chk-wake-ok').checked = !!log.wakeOk;
+
+      const pt = getDayPoint(dateStr);
+      const ptEl = document.getElementById('today-point-result');
+      if (pt === 1) {
+        ptEl.className = 'mt-3 text-center text-xs font-bold py-2 px-3 rounded-xl bg-amber-400 text-[#0B1020]';
+        ptEl.textContent = '🎉 +1 điểm tuần đã vào túi';
+      } else if (log.sleepOk || log.wakeOk) {
+        ptEl.className = 'mt-3 text-center text-xs font-bold py-2 px-3 rounded-xl bg-sky-400/20 text-sky-200 border border-sky-400/40';
+        ptEl.textContent = 'Được nửa rồi, tích thêm ô còn lại nhé';
+      } else {
+        ptEl.className = 'mt-3 text-center text-xs font-bold py-2 px-3 rounded-xl bg-[#0B1020]/60 border border-slate-700 text-slate-400';
+        ptEl.textContent = 'Hoàn thành cả 2 để nhận 1 điểm tuần';
+      }
+
+      document.getElementById('chk-skip-preview').checked = !!log.skipPreview;
+      document.getElementById('chk-late-sleep').checked = !!log.lateSleep;
+      const noteInput = document.getElementById('input-daily-note');
+      if (document.activeElement !== noteInput) noteInput.value = log.note || '';
+    }
+
+    function renderScheduleTab() {
+      const grid = document.getElementById('schedule-grid');
+      grid.innerHTML = '';
+      const weekStart = getWeekStart(state.selectedDate);
+      WEEKLY_SCHEDULE.forEach((s, i) => {
+        const dStr = addDays(weekStart, i);
+        const isSel = dStr === state.selectedDate;
+        const card = document.createElement('button');
+        card.type = 'button';
+        card.className = `text-left rounded-2xl p-4 border-2 transition ${
+          isSel ? 'bg-violet-500/15 border-amber-300' : 'bg-[#0B1020]/60 border-slate-700 hover:border-sky-400'
+        }`;
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="font-cute text-base font-bold text-slate-100">${s.name}</span>
+            <span class="text-[10px] font-bold px-2 py-0.5 rounded-full ${s.badgeColor}">Ngủ ${s.sleepTarget} · dậy ${s.wakeTarget}</span>
+          </div>
+          <div class="space-y-1.5 text-xs text-slate-300">
+            <p><span class="font-bold text-sky-300">Sáng:</span> ${s.blocks.morning}</p>
+            <p><span class="font-bold text-amber-300">Trưa/chiều:</span> ${s.blocks.afternoon}</p>
+            <p><span class="font-bold text-violet-300">Tối:</span> ${s.blocks.evening}</p>
+          </div>
+        `;
+        card.addEventListener('click', () => { state.selectedDate = dStr; saveState(); switchTab('today'); renderAll(); });
+        grid.appendChild(card);
+      });
+    }
+
+    function renderRewardsTab() {
+      const weekStart = getWeekStart(state.selectedDate);
+      const wkPts = computeWeekPoints(weekStart);
+      const claimed = !!state.claimedWeeks[weekStart];
+
+      document.getElementById('reward-week-text').textContent = `${wkPts} / 5 điểm`;
+      document.getElementById('reward-week-bar').style.width = `${Math.min(100, (wkPts / 5) * 100)}%`;
+
+      const claimBtn = document.getElementById('btn-claim-weekly');
+      if (claimed) {
+        claimBtn.className = 'pop-btn w-full rounded-2xl py-2.5 text-sm font-bold bg-sky-400/20 border-sky-400/50 text-sky-200 cursor-default';
+        claimBtn.textContent = '✅ Đã nhận thưởng tuần này';
+      } else if (wkPts >= 5) {
+        claimBtn.className = 'pop-btn w-full rounded-2xl py-2.5 text-sm font-extrabold bg-amber-400 text-[#0B1020]';
+        claimBtn.textContent = '🍜 Nhận thưởng cuối tuần ngay';
+      } else {
+        claimBtn.className = 'pop-btn w-full rounded-2xl py-2.5 text-sm font-bold bg-[#1C2545] text-slate-400 cursor-not-allowed';
+        claimBtn.textContent = `Cần thêm ${5 - wkPts} điểm để mở khóa`;
+      }
+
+      const monthStats = computeMonthStats();
+      document.getElementById('reward-month-text').textContent = `${monthStats.pct}% (${monthStats.okDays}/28 ngày)`;
+      document.getElementById('reward-month-bar').style.width = `${Math.min(100, monthStats.pct)}%`;
+
+      const totalFines = state.fines.reduce((sum, f) => sum + Number(f.amount || 0), 0);
+      document.getElementById('piggy-total-val').textContent = formatVND(totalFines);
+
+      const fineList = document.getElementById('fine-history-list');
+      fineList.innerHTML = '';
+      if (state.fines.length === 0) {
+        fineList.innerHTML = `<p class="text-xs text-slate-400 text-center py-4 bg-[#0B1020]/50 rounded-2xl border border-dashed border-slate-700">Heo đất đang trống, giữ vững phong độ nhe ✨</p>`;
+      } else {
+        state.fines.slice().reverse().forEach(f => {
+          const item = document.createElement('div');
+          item.className = 'flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-[#0B1020]/60 border border-sky-400/30 text-xs';
+          item.innerHTML = `
+            <div class="min-w-0">
+              <p class="font-bold text-slate-100 truncate">${f.reason}</p>
+              <p class="text-[10px] text-slate-400">${formatVNDate(f.date)}</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="font-cute font-bold text-amber-300">+${formatVND(f.amount)}</span>
+              <button type="button" class="text-slate-500 hover:text-amber-300" title="Xóa"><i data-lucide="trash-2" class="w-3.5 h-3.5"></i></button>
+            </div>
+          `;
+          item.querySelector('button').addEventListener('click', () => {
+            state.fines = state.fines.filter(x => x.id !== f.id);
+            saveState(); renderAll();
+          });
+          fineList.appendChild(item);
+        });
+      }
+      renderWeeklyChart();
+    }
+
+    function renderDrlTab() {
+      const sem = getActiveSemester();
+      // Sync semester select
+      const sel = document.getElementById('drl-semester-select');
+      sel.innerHTML = state.semesters.map(s => `<option value="${s.id}" ${s.id === sem.id ? 'selected' : ''}>${s.name}</option>`).join('');
+
+      const totals = calcDrlTotals(sem);
+      document.getElementById('drl-total-score').textContent = totals.total;
+      document.getElementById('drl-total-bar').style.width = `${totals.total}%`;
+      document.getElementById('drl-rank-badge').textContent = getDrlRank(totals.total);
+
+      const pills = document.getElementById('drl-section-pills');
+      pills.innerHTML = totals.sections.map(s => `
+        <div class="bg-[#0B1020]/70 border border-slate-700 rounded-xl p-2 text-center">
+          <p class="text-[10px] text-slate-400 truncate">${s.shortTitle}</p>
+          <p class="font-cute text-sm font-bold ${s.capped >= s.max ? 'text-amber-300' : 'text-sky-300'}">${s.capped}/${s.max}</p>
+        </div>
+      `).join('');
+
+      // Weekly activity log
+      const weekStart = getWeekStart(state.selectedDate);
+      const wkActs = state.drlActivities.filter(a => a.weekStart === weekStart);
+      document.getElementById('drl-week-badge-icon').textContent = wkActs.length >= 1 ? '🌟' : '🎯';
+      document.getElementById('drl-week-summary').textContent = wkActs.length >= 1
+        ? `Tuần này đã tham gia ${wkActs.length} hoạt động — đạt mục tiêu.`
+        : 'Tuần này chưa ghi hoạt động nào. Cố gắng ít nhất 1 lần nhé.';
+
+      const actLog = document.getElementById('drl-activity-log');
+      actLog.innerHTML = '';
+      wkActs.slice().reverse().forEach(a => {
+        const div = document.createElement('div');
+        div.className = 'flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl bg-[#0B1020]/70 border border-amber-400/30 text-[11px]';
+        div.innerHTML = `
+          <div class="min-w-0">
+            <p class="font-bold text-slate-100 truncate">${a.title}</p>
+            <p class="text-[10px] text-amber-300">${a.code ? a.code + ' · ' : ''}${formatVNDate(a.date)}</p>
+          </div>
+          <button type="button" class="text-slate-500 hover:text-amber-300"><i data-lucide="x" class="w-3.5 h-3.5"></i></button>
+        `;
+        div.querySelector('button').addEventListener('click', () => {
+          state.drlActivities = state.drlActivities.filter(x => x.id !== a.id);
+          saveState(); renderAll();
+        });
+        actLog.appendChild(div);
+      });
+
+      // Filter buttons
+      const fBtns = document.getElementById('drl-filter-btns');
+      fBtns.innerHTML = '';
+      [{ id: 'all', label: 'Tất cả' }, ...DRL_SECTIONS.map(s => ({ id: String(s.id), label: `Mục ${s.id}` }))].forEach(f => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        const active = String(drlSectionFilter) === f.id;
+        b.className = `shrink-0 rounded-xl px-3 py-1.5 text-xs font-bold border transition ${
+          active ? 'bg-violet-500 text-white border-violet-300' : 'bg-[#141B34] text-slate-300 border-slate-700 hover:border-amber-300'
+        }`;
+        b.textContent = f.label;
+        b.addEventListener('click', () => { drlSectionFilter = f.id; renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+        fBtns.appendChild(b);
+      });
+
+      // Criteria list
+      const q = (document.getElementById('drl-search').value || '').trim().toLowerCase();
+      const container = document.getElementById('drl-criteria-container');
+      container.innerHTML = '';
+
+      DRL_SECTIONS.forEach((sec, secIdx) => {
+        if (drlSectionFilter !== 'all' && String(sec.id) !== String(drlSectionFilter)) return;
+        const secStat = totals.sections[secIdx];
+
+        const filteredGroups = sec.groups.map(g => ({
+          ...g,
+          items: g.items.filter(item => !q || item.code.toLowerCase().includes(q) || item.name.toLowerCase().includes(q))
+        })).filter(g => g.items.length > 0);
+
+        if (filteredGroups.length === 0) return;
+
+        const box = document.createElement('div');
+        box.className = 'pop-card rounded-3xl p-4 sm:p-5';
+        box.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-700/80">
+            <h3 class="font-cute text-base sm:text-lg font-bold text-slate-100">${sec.title}</h3>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-violet-500/20 border border-violet-400/40 text-violet-200">
+              ${secStat.capped} / ${sec.max} điểm ${secStat.raw + secStat.penalty > sec.max ? '(đã chạm trần)' : ''}
+            </span>
+          </div>
+        `;
+
+        filteredGroups.forEach(g => {
+          const gWrap = document.createElement('div');
+          gWrap.className = 'mb-3 last:mb-0';
+          gWrap.innerHTML = `<p class="text-xs font-bold mb-2 ${g.isPenalty ? 'text-amber-300' : 'text-sky-300'}">${g.subtitle}</p>`;
+
+          const itemsDiv = document.createElement('div');
+          itemsDiv.className = 'space-y-1.5';
+
+          g.items.forEach(item => {
+            const entry = getDrlEntry(sem, item.code);
+            const curPts = calcDrlItemPoints(item, entry);
+            const row = document.createElement('div');
+            row.className = `flex flex-wrap items-center justify-between gap-2 p-2.5 rounded-2xl border text-xs ${
+              curPts > 0
+                ? 'bg-sky-400/10 border-sky-400/40'
+                : curPts < 0
+                ? 'bg-amber-400/10 border-amber-400/40'
+                : 'bg-[#0B1020]/55 border-slate-800'
+            }`;
+
+            const left = document.createElement('div');
+            left.className = 'flex-1 min-w-[200px]';
+            left.innerHTML = `
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <span class="font-mono text-[10px] font-bold px-1.5 py-0.5 rounded bg-slate-800 text-violet-300">${item.code}</span>
+                <span class="text-[10px] font-bold px-1.5 py-0.5 rounded ${g.isPenalty ? 'bg-amber-400/20 text-amber-300' : 'bg-sky-400/15 text-sky-300'}">${item.label}</span>
+              </div>
+              <p class="text-slate-200 font-medium mt-0.5">${item.name}</p>
+            `;
+            row.appendChild(left);
+
+            const ctrl = document.createElement('div');
+            ctrl.className = 'flex items-center gap-1.5 flex-wrap shrink-0';
+
+            if (item.type === 'single' || item.type === 'penaltySingle') {
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = `pop-btn rounded-xl px-3 py-1.5 font-bold ${
+                entry.checked
+                  ? (item.type === 'penaltySingle' ? 'bg-amber-400 text-[#0B1020]' : 'bg-sky-400 text-[#0B1020]')
+                  : 'bg-[#1C2545] text-slate-300'
+              }`;
+              btn.textContent = entry.checked ? `${curPts > 0 ? '+' : ''}${curPts}đ ✓` : 'Chọn';
+              btn.addEventListener('click', () => { entry.checked = !entry.checked; saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+              ctrl.appendChild(btn);
+            } else if (item.type === 'repeat' || item.type === 'penalty') {
+              const minus = document.createElement('button');
+              minus.type = 'button'; minus.textContent = '-';
+              minus.className = 'pop-btn w-7 h-7 rounded-lg bg-[#1C2545] text-slate-200 font-bold';
+              minus.addEventListener('click', () => { entry.count = Math.max(0, (entry.count || 0) - 1); saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+              const cnt = document.createElement('span');
+              cnt.className = 'min-w-[44px] text-center font-bold text-slate-100';
+              cnt.textContent = `${entry.count || 0} lần`;
+              const plus = document.createElement('button');
+              plus.type = 'button'; plus.textContent = '+';
+              plus.className = `pop-btn w-7 h-7 rounded-lg font-extrabold ${item.type === 'penalty' ? 'bg-amber-400 text-[#0B1020]' : 'bg-violet-500 text-white'}`;
+              plus.addEventListener('click', () => { entry.count = (entry.count || 0) + 1; saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+              ctrl.append(minus, cnt, plus);
+            } else if (item.type === 'choice') {
+              const chSel = document.createElement('select');
+              chSel.className = 'bg-[#141B34] text-slate-200 border border-slate-700 rounded-xl px-2 py-1 text-[11px] outline-none';
+              chSel.innerHTML = item.choices.map((ch, idx) => `<option value="${idx}" ${(entry.choiceIdx || 0) === idx ? 'selected' : ''}>${ch.text}</option>`).join('');
+              chSel.addEventListener('change', (e) => { entry.choiceIdx = Number(e.target.value); saveState(); renderDrlTab(); });
+              const btn = document.createElement('button');
+              btn.type = 'button';
+              btn.className = `pop-btn rounded-xl px-2.5 py-1 font-bold ${entry.checked ? 'bg-sky-400 text-[#0B1020]' : 'bg-[#1C2545] text-slate-300'}`;
+              btn.textContent = entry.checked ? `+${curPts}đ ✓` : 'Chọn';
+              btn.addEventListener('click', () => { entry.checked = !entry.checked; saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+              ctrl.append(chSel, btn);
+            } else if (item.type === 'repeatChoice' || item.type === 'penaltyChoice') {
+              if (!Array.isArray(entry.counts)) entry.counts = item.choices.map(() => 0);
+              item.choices.forEach((ch, idx) => {
+                const pill = document.createElement('div');
+                pill.className = 'flex items-center gap-1 bg-[#141B34] border border-slate-700 rounded-xl px-1.5 py-1';
+                const lbl = document.createElement('span');
+                lbl.className = 'text-[10px] text-slate-300';
+                lbl.textContent = ch.text;
+                const m = document.createElement('button');
+                m.type = 'button'; m.textContent = '-';
+                m.className = 'w-5 h-5 rounded bg-slate-800 text-slate-200 font-bold';
+                m.addEventListener('click', () => { entry.counts[idx] = Math.max(0, (entry.counts[idx] || 0) - 1); saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+                const c = document.createElement('span');
+                c.className = 'w-4 text-center font-bold text-amber-300';
+                c.textContent = entry.counts[idx] || 0;
+                const p = document.createElement('button');
+                p.type = 'button'; p.textContent = '+';
+                p.className = `w-5 h-5 rounded font-bold ${item.type === 'penaltyChoice' ? 'bg-amber-400 text-[#0B1020]' : 'bg-violet-500 text-white'}`;
+                p.addEventListener('click', () => { entry.counts[idx] = (entry.counts[idx] || 0) + 1; saveState(); renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+                pill.append(lbl, m, c, p);
+                ctrl.appendChild(pill);
+              });
+            } else if (item.type === 'custom') {
+              const inp = document.createElement('input');
+              inp.type = 'number'; inp.min = 0; inp.step = 1;
+              inp.value = entry.customPts || 0;
+              inp.className = 'w-16 bg-[#141B34] text-amber-300 font-bold border border-slate-700 focus:border-amber-400 rounded-xl px-2 py-1 text-center outline-none';
+              inp.addEventListener('input', (e) => { entry.customPts = Math.max(0, Number(e.target.value || 0)); saveState(); });
+              inp.addEventListener('blur', () => { renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+              const lbl = document.createElement('span');
+              lbl.className = 'text-[11px] text-slate-400'; lbl.textContent = 'điểm';
+              ctrl.append(inp, lbl);
+            }
+
+            row.appendChild(ctrl);
+            itemsDiv.appendChild(row);
+          });
+
+          gWrap.appendChild(itemsDiv);
+          box.appendChild(gWrap);
+        });
+
+        container.appendChild(box);
+      });
+    }
+
+    function renderGradesTab() {
+      const sem = getActiveSemester();
+      const sel = document.getElementById('grade-semester-select');
+      sel.innerHTML = state.semesters.map(s => `<option value="${s.id}" ${s.id === sem.id ? 'selected' : ''}>${s.name}</option>`).join('');
+
+      const targetInp = document.getElementById('input-gpa-target');
+      if (document.activeElement !== targetInp) targetInp.value = state.gpaTarget;
+
+      const stats = calcSemesterStats(sem);
+      const cum = calcCumulativeStats();
+      document.getElementById('grade-sem-gpa4').textContent = stats.gpa4.toFixed(2);
+      document.getElementById('grade-sem-avg10').textContent = stats.avg10.toFixed(2);
+      document.getElementById('grade-sem-credits').textContent = stats.credits;
+      document.getElementById('grade-cum-gpa4').textContent = cum.gpa4.toFixed(2);
+
+      const gap = Number(state.gpaTarget || 0) - cum.gpa4;
+      document.getElementById('grade-gap-note').textContent = cum.credits === 0
+        ? 'Chưa có môn học'
+        : gap > 0 ? `Cần +${gap.toFixed(2)} đạt mục tiêu` : 'Đã chạm mục tiêu 🎉';
+
+      const list = document.getElementById('subjects-list');
+      list.innerHTML = '';
+
+      if (sem.subjects.length === 0) {
+        list.innerHTML = `<div class="pop-card rounded-3xl p-8 text-center text-xs text-slate-400">Chưa có môn học nào trong <span class="text-sky-300 font-bold">${sem.name}</span>. Thêm môn ở khung trên để tính điểm tự động nhé.</div>`;
+      } else {
+        sem.subjects.forEach(subj => {
+          const r = calcSubjectResult(subj);
+          const card = document.createElement('div');
+          card.className = 'pop-card rounded-3xl p-4 sm:p-5';
+          card.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-slate-700/80">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h4 class="font-cute text-lg font-bold text-slate-100">${subj.name}</h4>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-violet-500/20 text-violet-200 border border-violet-400/40">${subj.credits} tín chỉ</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/40">${r.letter} · ${r.gpa4.toFixed(1)}</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="text-right">
+                  <span class="text-[10px] text-slate-400 block">Tổng kết</span>
+                  <span class="font-cute text-xl font-bold text-sky-300">${r.final10.toFixed(2)}</span>
+                </div>
+                <button type="button" class="btn-del-subj text-slate-500 hover:text-amber-300 p-1" title="Xóa môn"><i data-lucide="trash-2" class="w-4 h-4"></i></button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <!-- QT -->
+              <div class="bg-[#0B1020]/65 border border-slate-700 rounded-2xl p-2.5">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-violet-300">Quá trình</span>
+                  <div class="flex items-center gap-1">
+                    <input type="number" min="0" max="50" value="${r.qtPct}" class="inp-qt-pct w-11 bg-[#141B34] text-violet-200 font-bold border border-slate-600 rounded px-1 text-center outline-none" />
+                    <span class="text-[10px] text-slate-400">%</span>
+                  </div>
+                </div>
+                <input type="number" step="0.1" min="0" max="10" value="${subj.qtScore}" placeholder="0 - 10" class="inp-qt-score w-full font-cute text-base font-bold bg-[#141B34] text-slate-100 border border-slate-700 focus:border-violet-400 rounded-xl px-2.5 py-1 outline-none" />
+              </div>
+
+              <!-- GK -->
+              <div class="bg-[#0B1020]/65 border border-slate-700 rounded-2xl p-2.5">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-sky-300">Giữa kỳ</span>
+                  <div class="flex items-center gap-1">
+                    <input type="number" min="0" max="50" value="${r.gkPct}" class="inp-gk-pct w-11 bg-[#141B34] text-sky-200 font-bold border border-slate-600 rounded px-1 text-center outline-none" />
+                    <span class="text-[10px] text-slate-400">%</span>
+                  </div>
+                </div>
+                <input type="number" step="0.1" min="0" max="10" value="${subj.gkScore}" placeholder="0 - 10" class="inp-gk-score w-full font-cute text-base font-bold bg-[#141B34] text-slate-100 border border-slate-700 focus:border-sky-400 rounded-xl px-2.5 py-1 outline-none" />
+              </div>
+
+              <!-- CK (locked 50%) -->
+              <div class="bg-[#0B1020]/65 border border-amber-400/35 rounded-2xl p-2.5">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-amber-300">Cuối kỳ</span>
+                  <span class="text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-200">50% cố định</span>
+                </div>
+                <input type="number" step="0.1" min="0" max="10" value="${subj.ckScore}" placeholder="0 - 10" class="inp-ck-score w-full font-cute text-base font-bold bg-[#141B34] text-slate-100 border border-slate-700 focus:border-amber-400 rounded-xl px-2.5 py-1 outline-none" />
+              </div>
+
+              <!-- Bonus ticker -->
+              <div class="bg-amber-400/10 border border-amber-400/40 rounded-2xl p-2.5 flex flex-col justify-between">
+                <div class="flex items-center justify-between gap-1 mb-1">
+                  <span class="font-bold text-amber-200">Điểm +</span>
+                  <select class="sel-bonus-target text-[10px] bg-[#141B34] text-amber-200 border border-amber-400/40 rounded px-1 py-0.5 outline-none">
+                    <option value="qt" ${subj.bonusTarget === 'qt' ? 'selected' : ''}>Vào QT</option>
+                    <option value="gk" ${subj.bonusTarget === 'gk' ? 'selected' : ''}>Vào GK</option>
+                    <option value="total" ${subj.bonusTarget === 'total' ? 'selected' : ''}>Vào tổng</option>
+                  </select>
+                </div>
+                <div class="flex items-center justify-between gap-1">
+                  <button type="button" class="btn-bonus-minus pop-btn w-7 h-7 rounded-lg bg-[#141B34] text-slate-200 font-bold">-</button>
+                  <span class="text-[11px] font-bold text-amber-200 text-center">${subj.bonusCount || 0} lần<br><span class="text-[10px] text-slate-300">(+${r.bonusTotal.toFixed(2)})</span></span>
+                  <button type="button" class="btn-bonus-plus pop-btn px-2.5 h-7 rounded-lg bg-amber-400 text-[#0B1020] font-extrabold">+1 tick</button>
+                </div>
+              </div>
+            </div>
+          `;
+
+          card.querySelector('.btn-del-subj').addEventListener('click', () => {
+            sem.subjects = sem.subjects.filter(x => x.id !== subj.id);
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.inp-qt-pct').addEventListener('change', (e) => {
+            subj.qtPct = Math.max(0, Math.min(50, Number(e.target.value || 0)));
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.inp-gk-pct').addEventListener('change', (e) => {
+            const gk = Math.max(0, Math.min(50, Number(e.target.value || 0)));
+            subj.qtPct = 50 - gk;
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.inp-qt-score').addEventListener('change', (e) => {
+            subj.qtScore = Math.max(0, Math.min(10, Number(e.target.value || 0)));
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.inp-gk-score').addEventListener('change', (e) => {
+            subj.gkScore = Math.max(0, Math.min(10, Number(e.target.value || 0)));
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.inp-ck-score').addEventListener('change', (e) => {
+            subj.ckScore = Math.max(0, Math.min(10, Number(e.target.value || 0)));
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.sel-bonus-target').addEventListener('change', (e) => {
+            subj.bonusTarget = e.target.value;
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.btn-bonus-minus').addEventListener('click', () => {
+            subj.bonusCount = Math.max(0, (subj.bonusCount || 0) - 1);
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+          });
+          card.querySelector('.btn-bonus-plus').addEventListener('click', () => {
+            subj.bonusCount = (subj.bonusCount || 0) + 1;
+            saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+            showToast(`+1 điểm cộng môn ${subj.name} 🌟`);
+          });
+
+          list.appendChild(card);
+        });
+      }
+      renderGradesChart();
+    }
+
+    // =====================================================
+    // 6. CHARTS (Dark theme colors: gold, violet, sky)
+    // =====================================================
+    function renderWeeklyChart() {
+      const ctx = document.getElementById('weeklyChart');
+      if (!ctx || typeof Chart === 'undefined') return;
+      const weekStart = getWeekStart(state.selectedDate);
+      const labels = WEEKLY_SCHEDULE.map(s => s.short);
+      const data = WEEKLY_SCHEDULE.map((s, idx) => {
+        const log = state.logs[addDays(weekStart, idx)];
+        if (!log) return 0;
+        return Math.round((s.tasks.filter(t => !!log.tasks[t.id]).length / s.tasks.length) * 100);
+      });
+
+      if (weeklyChartInstance) {
+        weeklyChartInstance.data.datasets[0].data = data;
+        weeklyChartInstance.update();
+        return;
+      }
+
+      weeklyChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: '% hoàn thành',
+            data,
+            backgroundColor: ['#38BDF8', '#8B5CF6', '#FACC15', '#38BDF8', '#8B5CF6', '#FACC15', '#60A5FA'],
+            borderRadius: 10
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(148,163,184,0.1)' } },
+            y: { beginAtZero: true, max: 100, ticks: { color: '#CBD5E1', callback: v => v + '%' }, grid: { color: 'rgba(148,163,184,0.1)' } }
+          },
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    function renderGradesChart() {
+      const ctx = document.getElementById('gradesChart');
+      if (!ctx || typeof Chart === 'undefined') return;
+      const sem = getActiveSemester();
+      const labels = sem.subjects.map(s => s.name);
+      const data = sem.subjects.map(s => calcSubjectResult(s).final10);
+
+      if (gradesChartInstance) {
+        gradesChartInstance.data.labels = labels;
+        gradesChartInstance.data.datasets[0].data = data;
+        gradesChartInstance.update();
+        return;
+      }
+
+      gradesChartInstance = new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            label: 'Điểm hệ 10',
+            data,
+            backgroundColor: '#FACC15',
+            borderColor: '#8B5CF6',
+            borderWidth: 2,
+            borderRadius: 10
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            x: { ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(148,163,184,0.1)' } },
+            y: { beginAtZero: true, max: 10, ticks: { color: '#CBD5E1' }, grid: { color: 'rgba(148,163,184,0.1)' } }
+          },
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    // =====================================================
+    // 7. TIMER, TABS & EVENTS
+    // =====================================================
+    let lastRealTodayStr = '';
+    function getEffectiveTodayStr() {
+      const realToday = formatDateStr(new Date());
+      return realToday >= START_DATE_STR ? realToday : START_DATE_STR;
+    }
+
+    function updateCutoffTimer() {
+      const now = new Date();
+      const realToday = formatDateStr(now);
+      const clockEl = document.getElementById('live-clock');
+      if (clockEl) {
+        const hh = String(now.getHours()).padStart(2, '0');
+        const mm = String(now.getMinutes()).padStart(2, '0');
+        const ss = String(now.getSeconds()).padStart(2, '0');
+        clockEl.textContent = `🕒 ${hh}:${mm}:${ss}`;
+      }
+      if (lastRealTodayStr && realToday !== lastRealTodayStr) {
+        lastRealTodayStr = realToday;
+        state.selectedDate = getEffectiveTodayStr();
+        saveState();
+        renderAll();
+        showToast('Đã sang ngày mới — tự cập nhật lịch hôm nay ✨');
+      } else if (!lastRealTodayStr) {
+        lastRealTodayStr = realToday;
+      }
+
+      const target = new Date(now);
+      target.setHours(22, 45, 0, 0);
+      const diffMs = target - now;
+      const el = document.getElementById('cutoff-countdown');
+      if (!el) return;
+      if (diffMs <= 0) {
+        el.textContent = 'Cắt game ngay!';
+        el.className = 'font-cute text-sm font-bold text-amber-300 leading-tight';
+        return;
+      }
+      const h = String(Math.floor(diffMs / 3600000)).padStart(2, '0');
+      const m = String(Math.floor((diffMs % 3600000) / 60000)).padStart(2, '0');
+      const s = String(Math.floor((diffMs % 60000) / 1000)).padStart(2, '0');
+      el.textContent = `${h}:${m}:${s}`;
+      el.className = 'font-cute text-lg font-bold text-amber-200 tabular-nums leading-tight';
+    }
+
+    function switchTab(name) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.add('hidden'));
+      document.getElementById(`tab-${name}`).classList.remove('hidden');
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        btn.className = btn.dataset.tab === name
+          ? 'nav-tab tab-active shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5'
+          : 'nav-tab tab-inactive shrink-0 rounded-2xl px-3.5 py-2 text-xs sm:text-sm font-bold flex items-center gap-1.5';
+      });
+      if (name === 'rewards') setTimeout(renderWeeklyChart, 50);
+      if (name === 'grades') setTimeout(renderGradesChart, 50);
+    }
+
+    function bindEvents() {
+      // PIN
+      document.querySelectorAll('.pin-key').forEach(b => b.addEventListener('click', () => handlePinDigit(b.dataset.pin)));
+      document.getElementById('pin-clear').addEventListener('click', () => { pinBuffer = ''; updatePinDots(); });
+      document.getElementById('pin-back').addEventListener('click', () => { pinBuffer = pinBuffer.slice(0, -1); updatePinDots(); });
+
+      // Tabs
+      document.querySelectorAll('.nav-tab').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+      // Day nav
+      document.getElementById('btn-prev-day').addEventListener('click', () => { state.selectedDate = addDays(state.selectedDate, -1); saveState(); renderAll(); });
+      document.getElementById('btn-next-day').addEventListener('click', () => { state.selectedDate = addDays(state.selectedDate, 1); saveState(); renderAll(); });
+      document.getElementById('btn-jump-today').addEventListener('click', () => { state.selectedDate = getEffectiveTodayStr(); saveState(); renderAll(); showToast('Đã về đúng ngày thực tế hôm nay'); });
+      document.getElementById('btn-jump-start').addEventListener('click', () => { state.selectedDate = START_DATE_STR; saveState(); renderAll(); });
+
+      // Shortcuts
+      document.getElementById('btn-phone-away').addEventListener('click', () => {
+        const log = getDayLog(state.selectedDate); log.phoneAway = !log.phoneAway;
+        if (log.phoneAway) showToast('Xuất sắc! Điện thoại đã sạc xa giường 📵');
+        saveState(); renderAll();
+      });
+      document.getElementById('btn-goto-drl').addEventListener('click', () => switchTab('drl'));
+      document.getElementById('btn-quick-fine').addEventListener('click', () => { switchTab('rewards'); document.getElementById('fine-reason').focus(); });
+
+      // Sleep/wake
+      document.getElementById('chk-sleep-ok').addEventListener('change', (e) => {
+        const log = getDayLog(state.selectedDate); const before = getDayPoint(state.selectedDate);
+        log.sleepOk = e.target.checked;
+        if (before === 0 && getDayPoint(state.selectedDate) === 1) { fireConfetti(); showToast('+1 điểm tuần đã vào túi ⭐'); }
+        saveState(); renderAll();
+      });
+      document.getElementById('chk-wake-ok').addEventListener('change', (e) => {
+        const log = getDayLog(state.selectedDate); const before = getDayPoint(state.selectedDate);
+        log.wakeOk = e.target.checked;
+        if (before === 0 && getDayPoint(state.selectedDate) === 1) { fireConfetti(); showToast('+1 điểm tuần đã vào túi ⭐'); }
+        saveState(); renderAll();
+      });
+
+      // Penalties
+      document.getElementById('chk-skip-preview').addEventListener('change', (e) => {
+        getDayLog(state.selectedDate).skipPreview = e.target.checked;
+        if (e.target.checked) showToast('Đã ghi nhớ: sáng mai dậy 5h40 nhé', 'warn');
+        saveState(); renderAll();
+      });
+      document.getElementById('chk-late-sleep').addEventListener('change', (e) => {
+        getDayLog(state.selectedDate).lateSleep = e.target.checked;
+        if (e.target.checked) showToast('Đã ghi nhận: ngày mai cấm chơi game 1 ngày', 'error');
+        saveState(); renderAll();
+      });
+      document.getElementById('input-daily-note').addEventListener('input', (e) => {
+        getDayLog(state.selectedDate).note = e.target.value; saveState();
+      });
+      document.getElementById('btn-random-chore').addEventListener('click', () => {
+        const pick = RANDOM_CHORES[Math.floor(Math.random() * RANDOM_CHORES.length)];
+        getDayLog(state.selectedDate).note = pick;
+        document.getElementById('input-daily-note').value = pick;
+        saveState(); showToast(`Việc vặt gợi ý: ${pick}`, 'warn');
+      });
+
+      // Rewards & fines
+      document.getElementById('btn-claim-weekly').addEventListener('click', () => {
+        const wkStart = getWeekStart(state.selectedDate);
+        if (state.claimedWeeks[wkStart]) return;
+        if (computeWeekPoints(wkStart) >= 5) {
+          state.claimedWeeks[wkStart] = true; saveState(); fireConfetti();
+          showToast('Tới giờ thưởng mì cay tomyum / matcha rồi 🍜'); renderAll();
+        }
+      });
+      document.querySelectorAll('.btn-add-fine').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const amount = Number(btn.dataset.fine);
+          const inp = document.getElementById('fine-reason');
+          state.fines.push({ id: 'f-' + Date.now(), date: state.selectedDate, amount, reason: inp.value.trim() || 'Thức quá 0h không lý do chính đáng' });
+          inp.value = ''; saveState(); showToast(`Đút heo đất +${formatVND(amount)} 🐷`, 'warn'); renderAll();
+        });
+      });
+
+      // ĐRL semester + weekly activity + search
+      document.getElementById('drl-semester-select').addEventListener('change', (e) => {
+        state.activeSemesterId = e.target.value; saveState(); renderAll();
+      });
+      document.getElementById('drl-search').addEventListener('input', () => { renderDrlTab(); if (window.lucide) lucide.createIcons(); });
+      document.getElementById('btn-add-drl-activity').addEventListener('click', () => {
+        const titleInp = document.getElementById('input-drl-activity');
+        const codeInp = document.getElementById('input-drl-activity-code');
+        const title = titleInp.value.trim();
+        if (!title) { showToast('Nhập tên hoạt động trước nha', 'warn'); return; }
+        state.drlActivities.push({
+          id: 'act-' + Date.now(),
+          date: state.selectedDate,
+          weekStart: getWeekStart(state.selectedDate),
+          title,
+          code: codeInp.value.trim().toUpperCase()
+        });
+        titleInp.value = ''; codeInp.value = '';
+        saveState(); fireConfetti(); showToast('Đã ghi hoạt động ĐRL tuần này 🌟'); renderAll();
+      });
+
+      // Grades semester + add subject
+      document.getElementById('grade-semester-select').addEventListener('change', (e) => {
+        state.activeSemesterId = e.target.value; saveState(); renderAll();
+      });
+      document.getElementById('input-gpa-target').addEventListener('input', (e) => {
+        state.gpaTarget = Number(e.target.value || 0); saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+      });
+      document.getElementById('btn-add-semester').addEventListener('click', () => {
+        document.getElementById('input-new-semester').value = '';
+        const m = document.getElementById('semester-modal');
+        m.classList.remove('hidden'); m.classList.add('flex');
+      });
+      document.getElementById('btn-sem-cancel').addEventListener('click', () => {
+        const m = document.getElementById('semester-modal'); m.classList.add('hidden'); m.classList.remove('flex');
+      });
+      document.getElementById('btn-sem-save').addEventListener('click', () => {
+        const name = document.getElementById('input-new-semester').value.trim();
+        if (!name) return;
+        const id = 'sem-' + Date.now();
+        state.semesters.push({ id, name, subjects: [], drlData: {} });
+        state.activeSemesterId = id;
+        const m = document.getElementById('semester-modal'); m.classList.add('hidden'); m.classList.remove('flex');
+        saveState(); renderAll(); showToast(`Đã tạo ${name}`);
+      });
+      document.getElementById('btn-del-semester').addEventListener('click', () => {
+        if (state.semesters.length <= 1) { showToast('Phải giữ lại ít nhất 1 học kỳ nha', 'warn'); return; }
+        const sem = getActiveSemester();
+        openConfirm(`Xóa ${sem.name} cùng toàn bộ môn học và ĐRL của kỳ này?`, () => {
+          state.semesters = state.semesters.filter(s => s.id !== sem.id);
+          state.activeSemesterId = state.semesters[0].id;
+          saveState(); renderAll(); showToast('Đã xóa học kỳ', 'warn');
+        });
+      });
+
+      document.getElementById('btn-add-subject').addEventListener('click', () => {
+        const nameInp = document.getElementById('new-subj-name');
+        const name = nameInp.value.trim();
+        if (!name) { showToast('Nhập tên môn học trước nha', 'warn'); return; }
+        const credits = Math.max(1, Number(document.getElementById('new-subj-credits').value || 3));
+        const qtPct = Math.max(0, Math.min(50, Number(document.getElementById('new-subj-qt-pct').value || 20)));
+        const bonusVal = Math.max(0.05, Number(document.getElementById('new-subj-bonus-val').value || 0.25));
+        getActiveSemester().subjects.push({
+          id: 'subj-' + Date.now(),
+          name, credits, qtPct,
+          qtScore: 0, gkScore: 0, ckScore: 0,
+          bonusVal, bonusCount: 0, bonusTarget: 'qt'
+        });
+        nameInp.value = '';
+        saveState(); renderGradesTab(); if (window.lucide) lucide.createIcons();
+        showToast(`Đã thêm môn ${name}`);
+      });
+
+      // Home screen guide modal
+      document.getElementById('btn-home-guide').addEventListener('click', () => {
+        const m = document.getElementById('home-guide-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+      });
+      document.getElementById('btn-close-home-guide').addEventListener('click', () => {
+        const m = document.getElementById('home-guide-modal'); m.classList.add('hidden'); m.classList.remove('flex');
+      });
+
+      // Lock & settings
+      document.getElementById('btn-lock').addEventListener('click', showLockScreen);
+      document.getElementById('btn-settings').addEventListener('click', () => {
+        document.getElementById('chk-require-pin').checked = !!state.requirePin;
+        const m = document.getElementById('settings-modal'); m.classList.remove('hidden'); m.classList.add('flex');
+      });
+      document.getElementById('btn-close-settings').addEventListener('click', () => {
+        const m = document.getElementById('settings-modal'); m.classList.add('hidden'); m.classList.remove('flex');
+      });
+      document.getElementById('btn-save-pin').addEventListener('click', () => {
+        const newPin = document.getElementById('input-new-pin').value.trim();
+        if (!/^\d{4}$/.test(newPin)) { showToast('Mã PIN phải gồm đúng 4 chữ số', 'error'); return; }
+        state.pin = newPin; document.getElementById('input-new-pin').value = '';
+        saveState(); showToast('Đã đổi mã PIN thành công 🔐');
+      });
+      document.getElementById('chk-require-pin').addEventListener('change', (e) => {
+        state.requirePin = e.target.checked; saveState();
+      });
+
+      // Export / import
+      document.getElementById('btn-export-data').addEventListener('click', () => {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a'); a.href = url; a.download = `bikip-kyluat-uel-${formatDateStr(new Date())}.json`; a.click();
+        URL.revokeObjectURL(url); showToast('Đã xuất file sao lưu .json');
+      });
+      document.getElementById('input-import-data').addEventListener('change', (e) => {
+        const file = e.target.files[0]; if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(reader.result);
+            if (!parsed || typeof parsed !== 'object') throw new Error('Invalid');
+            state = { ...JSON.parse(JSON.stringify(DEFAULT_STATE)), ...parsed };
+            saveState(); renderAll(); showToast('Đã khôi phục dữ liệu thành công');
+          } catch (err) { showToast('File không hợp lệ, thử lại nhe', 'error'); }
+        };
+        reader.readAsText(file); e.target.value = '';
+      });
+
+      document.getElementById('btn-reset-all').addEventListener('click', () => {
+        openConfirm('Xóa toàn bộ dấu tích, heo đất, ĐRL và bảng điểm?', () => {
+          state = JSON.parse(JSON.stringify(DEFAULT_STATE)); saveState(); renderAll();
+          document.getElementById('settings-modal').classList.add('hidden');
+          document.getElementById('settings-modal').classList.remove('flex');
+          showToast('Đã đặt lại dữ liệu', 'warn');
+        });
+      });
+
+      document.getElementById('btn-confirm-cancel').addEventListener('click', closeConfirm);
+      document.getElementById('btn-confirm-ok').addEventListener('click', () => { if (confirmCallback) confirmCallback(); closeConfirm(); });
+
+      window.addEventListener('keydown', (e) => {
+        if (document.getElementById('lock-screen').classList.contains('hidden')) return;
+        if (/^\d$/.test(e.key)) handlePinDigit(e.key);
+        if (e.key === 'Backspace') { pinBuffer = pinBuffer.slice(0, -1); updatePinDots(); }
+      });
+    }
+
+    // =====================================================
+    // 8. INIT
+    // =====================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      // Tự động cập nhật lịch theo thời gian thực (nếu đã tới 18/12 trở đi thì nhảy về hôm nay)
+      state.selectedDate = getEffectiveTodayStr();
+      saveState();
+      bindEvents();
+      if (!state.requirePin) hideLockScreen(); else showLockScreen();
+      renderAll();
+      updateCutoffTimer();
+      setInterval(updateCutoffTimer, 1000);
+    });
+  </script>
+</body>
+</html>
